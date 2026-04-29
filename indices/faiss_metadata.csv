@@ -1,0 +1,2077 @@
+chunk_id,title,original_doc_title,faiss_id
+doc0_chunk0,Machine learning [1],Machine learning,0
+doc0_chunk1,Machine learning [2],Machine learning,1
+doc0_chunk2,Machine learning [3],Machine learning,2
+doc0_chunk3,Machine learning [4],Machine learning,3
+doc0_chunk4,Machine learning [5],Machine learning,4
+doc0_chunk5,Machine learning [6],Machine learning,5
+doc0_chunk6,Machine learning [7],Machine learning,6
+doc0_chunk7,Machine learning [8],Machine learning,7
+doc0_chunk8,Machine learning [9],Machine learning,8
+doc0_chunk9,Machine learning [10],Machine learning,9
+doc0_chunk10,Machine learning [11],Machine learning,10
+doc0_chunk11,Machine learning [12],Machine learning,11
+doc0_chunk12,Machine learning [13],Machine learning,12
+doc0_chunk13,Machine learning [14],Machine learning,13
+doc0_chunk14,Machine learning [15],Machine learning,14
+doc0_chunk15,Machine learning [16],Machine learning,15
+doc0_chunk16,Machine learning [17],Machine learning,16
+doc0_chunk17,Machine learning [18],Machine learning,17
+doc0_chunk18,Machine learning [19],Machine learning,18
+doc0_chunk19,Machine learning [20],Machine learning,19
+doc0_chunk20,Machine learning [21],Machine learning,20
+doc0_chunk21,Machine learning [22],Machine learning,21
+doc0_chunk22,Machine learning [23],Machine learning,22
+doc0_chunk23,Machine learning [24],Machine learning,23
+doc0_chunk24,Machine learning [25],Machine learning,24
+doc0_chunk25,Machine learning [26],Machine learning,25
+doc0_chunk26,Machine learning [27],Machine learning,26
+doc0_chunk27,Machine learning [28],Machine learning,27
+doc0_chunk28,Machine learning [29],Machine learning,28
+doc0_chunk29,Machine learning [30],Machine learning,29
+doc0_chunk30,Machine learning [31],Machine learning,30
+doc0_chunk31,Machine learning [32],Machine learning,31
+doc0_chunk32,Machine learning [33],Machine learning,32
+doc0_chunk33,Machine learning [34],Machine learning,33
+doc0_chunk34,Machine learning [35],Machine learning,34
+doc0_chunk35,Machine learning [36],Machine learning,35
+doc0_chunk36,Machine learning [37],Machine learning,36
+doc0_chunk37,Machine learning [38],Machine learning,37
+doc0_chunk38,Machine learning [39],Machine learning,38
+doc0_chunk39,Machine learning [40],Machine learning,39
+doc0_chunk40,Machine learning [41],Machine learning,40
+doc0_chunk41,Machine learning [42],Machine learning,41
+doc0_chunk42,Machine learning [43],Machine learning,42
+doc0_chunk43,Machine learning [44],Machine learning,43
+doc0_chunk44,Machine learning [45],Machine learning,44
+doc0_chunk45,Machine learning [46],Machine learning,45
+doc0_chunk46,Machine learning [47],Machine learning,46
+doc0_chunk47,Machine learning [48],Machine learning,47
+doc0_chunk48,Machine learning [49],Machine learning,48
+doc0_chunk49,Machine learning [50],Machine learning,49
+doc0_chunk50,Machine learning [51],Machine learning,50
+doc0_chunk51,Machine learning [52],Machine learning,51
+doc0_chunk52,Machine learning [53],Machine learning,52
+doc0_chunk53,Machine learning [54],Machine learning,53
+doc0_chunk54,Machine learning [55],Machine learning,54
+doc0_chunk55,Machine learning [56],Machine learning,55
+doc0_chunk56,Machine learning [57],Machine learning,56
+doc0_chunk57,Machine learning [58],Machine learning,57
+doc0_chunk58,Machine learning [59],Machine learning,58
+doc0_chunk59,Machine learning [60],Machine learning,59
+doc0_chunk60,Machine learning [61],Machine learning,60
+doc0_chunk61,Machine learning [62],Machine learning,61
+doc0_chunk62,Machine learning [63],Machine learning,62
+doc0_chunk63,Machine learning [64],Machine learning,63
+doc0_chunk64,Machine learning [65],Machine learning,64
+doc0_chunk65,Machine learning [66],Machine learning,65
+doc0_chunk66,Machine learning [67],Machine learning,66
+doc1_chunk0,Artificial intelligence [1],Artificial intelligence,67
+doc1_chunk1,Artificial intelligence [2],Artificial intelligence,68
+doc1_chunk2,Artificial intelligence [3],Artificial intelligence,69
+doc1_chunk3,Artificial intelligence [4],Artificial intelligence,70
+doc1_chunk4,Artificial intelligence [5],Artificial intelligence,71
+doc1_chunk5,Artificial intelligence [6],Artificial intelligence,72
+doc1_chunk6,Artificial intelligence [7],Artificial intelligence,73
+doc1_chunk7,Artificial intelligence [8],Artificial intelligence,74
+doc1_chunk8,Artificial intelligence [9],Artificial intelligence,75
+doc1_chunk9,Artificial intelligence [10],Artificial intelligence,76
+doc1_chunk10,Artificial intelligence [11],Artificial intelligence,77
+doc1_chunk11,Artificial intelligence [12],Artificial intelligence,78
+doc1_chunk12,Artificial intelligence [13],Artificial intelligence,79
+doc1_chunk13,Artificial intelligence [14],Artificial intelligence,80
+doc1_chunk14,Artificial intelligence [15],Artificial intelligence,81
+doc1_chunk15,Artificial intelligence [16],Artificial intelligence,82
+doc1_chunk16,Artificial intelligence [17],Artificial intelligence,83
+doc1_chunk17,Artificial intelligence [18],Artificial intelligence,84
+doc1_chunk18,Artificial intelligence [19],Artificial intelligence,85
+doc1_chunk19,Artificial intelligence [20],Artificial intelligence,86
+doc1_chunk20,Artificial intelligence [21],Artificial intelligence,87
+doc1_chunk21,Artificial intelligence [22],Artificial intelligence,88
+doc1_chunk22,Artificial intelligence [23],Artificial intelligence,89
+doc1_chunk23,Artificial intelligence [24],Artificial intelligence,90
+doc1_chunk24,Artificial intelligence [25],Artificial intelligence,91
+doc1_chunk25,Artificial intelligence [26],Artificial intelligence,92
+doc1_chunk26,Artificial intelligence [27],Artificial intelligence,93
+doc1_chunk27,Artificial intelligence [28],Artificial intelligence,94
+doc1_chunk28,Artificial intelligence [29],Artificial intelligence,95
+doc1_chunk29,Artificial intelligence [30],Artificial intelligence,96
+doc1_chunk30,Artificial intelligence [31],Artificial intelligence,97
+doc1_chunk31,Artificial intelligence [32],Artificial intelligence,98
+doc1_chunk32,Artificial intelligence [33],Artificial intelligence,99
+doc1_chunk33,Artificial intelligence [34],Artificial intelligence,100
+doc1_chunk34,Artificial intelligence [35],Artificial intelligence,101
+doc1_chunk35,Artificial intelligence [36],Artificial intelligence,102
+doc1_chunk36,Artificial intelligence [37],Artificial intelligence,103
+doc1_chunk37,Artificial intelligence [38],Artificial intelligence,104
+doc1_chunk38,Artificial intelligence [39],Artificial intelligence,105
+doc1_chunk39,Artificial intelligence [40],Artificial intelligence,106
+doc1_chunk40,Artificial intelligence [41],Artificial intelligence,107
+doc1_chunk41,Artificial intelligence [42],Artificial intelligence,108
+doc1_chunk42,Artificial intelligence [43],Artificial intelligence,109
+doc1_chunk43,Artificial intelligence [44],Artificial intelligence,110
+doc1_chunk44,Artificial intelligence [45],Artificial intelligence,111
+doc1_chunk45,Artificial intelligence [46],Artificial intelligence,112
+doc1_chunk46,Artificial intelligence [47],Artificial intelligence,113
+doc1_chunk47,Artificial intelligence [48],Artificial intelligence,114
+doc1_chunk48,Artificial intelligence [49],Artificial intelligence,115
+doc1_chunk49,Artificial intelligence [50],Artificial intelligence,116
+doc1_chunk50,Artificial intelligence [51],Artificial intelligence,117
+doc1_chunk51,Artificial intelligence [52],Artificial intelligence,118
+doc1_chunk52,Artificial intelligence [53],Artificial intelligence,119
+doc1_chunk53,Artificial intelligence [54],Artificial intelligence,120
+doc1_chunk54,Artificial intelligence [55],Artificial intelligence,121
+doc1_chunk55,Artificial intelligence [56],Artificial intelligence,122
+doc1_chunk56,Artificial intelligence [57],Artificial intelligence,123
+doc1_chunk57,Artificial intelligence [58],Artificial intelligence,124
+doc1_chunk58,Artificial intelligence [59],Artificial intelligence,125
+doc1_chunk59,Artificial intelligence [60],Artificial intelligence,126
+doc1_chunk60,Artificial intelligence [61],Artificial intelligence,127
+doc1_chunk61,Artificial intelligence [62],Artificial intelligence,128
+doc1_chunk62,Artificial intelligence [63],Artificial intelligence,129
+doc1_chunk63,Artificial intelligence [64],Artificial intelligence,130
+doc1_chunk64,Artificial intelligence [65],Artificial intelligence,131
+doc1_chunk65,Artificial intelligence [66],Artificial intelligence,132
+doc1_chunk66,Artificial intelligence [67],Artificial intelligence,133
+doc1_chunk67,Artificial intelligence [68],Artificial intelligence,134
+doc1_chunk68,Artificial intelligence [69],Artificial intelligence,135
+doc1_chunk69,Artificial intelligence [70],Artificial intelligence,136
+doc1_chunk70,Artificial intelligence [71],Artificial intelligence,137
+doc1_chunk71,Artificial intelligence [72],Artificial intelligence,138
+doc1_chunk72,Artificial intelligence [73],Artificial intelligence,139
+doc1_chunk73,Artificial intelligence [74],Artificial intelligence,140
+doc1_chunk74,Artificial intelligence [75],Artificial intelligence,141
+doc1_chunk75,Artificial intelligence [76],Artificial intelligence,142
+doc1_chunk76,Artificial intelligence [77],Artificial intelligence,143
+doc1_chunk77,Artificial intelligence [78],Artificial intelligence,144
+doc1_chunk78,Artificial intelligence [79],Artificial intelligence,145
+doc1_chunk79,Artificial intelligence [80],Artificial intelligence,146
+doc1_chunk80,Artificial intelligence [81],Artificial intelligence,147
+doc1_chunk81,Artificial intelligence [82],Artificial intelligence,148
+doc1_chunk82,Artificial intelligence [83],Artificial intelligence,149
+doc1_chunk83,Artificial intelligence [84],Artificial intelligence,150
+doc1_chunk84,Artificial intelligence [85],Artificial intelligence,151
+doc1_chunk85,Artificial intelligence [86],Artificial intelligence,152
+doc1_chunk86,Artificial intelligence [87],Artificial intelligence,153
+doc1_chunk87,Artificial intelligence [88],Artificial intelligence,154
+doc1_chunk88,Artificial intelligence [89],Artificial intelligence,155
+doc1_chunk89,Artificial intelligence [90],Artificial intelligence,156
+doc1_chunk90,Artificial intelligence [91],Artificial intelligence,157
+doc1_chunk91,Artificial intelligence [92],Artificial intelligence,158
+doc1_chunk92,Artificial intelligence [93],Artificial intelligence,159
+doc1_chunk93,Artificial intelligence [94],Artificial intelligence,160
+doc1_chunk94,Artificial intelligence [95],Artificial intelligence,161
+doc1_chunk95,Artificial intelligence [96],Artificial intelligence,162
+doc2_chunk0,Deep learning [1],Deep learning,163
+doc2_chunk1,Deep learning [2],Deep learning,164
+doc2_chunk2,Deep learning [3],Deep learning,165
+doc2_chunk3,Deep learning [4],Deep learning,166
+doc2_chunk4,Deep learning [5],Deep learning,167
+doc2_chunk5,Deep learning [6],Deep learning,168
+doc2_chunk6,Deep learning [7],Deep learning,169
+doc2_chunk7,Deep learning [8],Deep learning,170
+doc2_chunk8,Deep learning [9],Deep learning,171
+doc2_chunk9,Deep learning [10],Deep learning,172
+doc2_chunk10,Deep learning [11],Deep learning,173
+doc2_chunk11,Deep learning [12],Deep learning,174
+doc2_chunk12,Deep learning [13],Deep learning,175
+doc2_chunk13,Deep learning [14],Deep learning,176
+doc2_chunk14,Deep learning [15],Deep learning,177
+doc2_chunk15,Deep learning [16],Deep learning,178
+doc2_chunk16,Deep learning [17],Deep learning,179
+doc2_chunk17,Deep learning [18],Deep learning,180
+doc2_chunk18,Deep learning [19],Deep learning,181
+doc2_chunk19,Deep learning [20],Deep learning,182
+doc2_chunk20,Deep learning [21],Deep learning,183
+doc2_chunk21,Deep learning [22],Deep learning,184
+doc2_chunk22,Deep learning [23],Deep learning,185
+doc2_chunk23,Deep learning [24],Deep learning,186
+doc2_chunk24,Deep learning [25],Deep learning,187
+doc2_chunk25,Deep learning [26],Deep learning,188
+doc2_chunk26,Deep learning [27],Deep learning,189
+doc2_chunk27,Deep learning [28],Deep learning,190
+doc2_chunk28,Deep learning [29],Deep learning,191
+doc2_chunk29,Deep learning [30],Deep learning,192
+doc2_chunk30,Deep learning [31],Deep learning,193
+doc2_chunk31,Deep learning [32],Deep learning,194
+doc2_chunk32,Deep learning [33],Deep learning,195
+doc2_chunk33,Deep learning [34],Deep learning,196
+doc2_chunk34,Deep learning [35],Deep learning,197
+doc2_chunk35,Deep learning [36],Deep learning,198
+doc2_chunk36,Deep learning [37],Deep learning,199
+doc2_chunk37,Deep learning [38],Deep learning,200
+doc2_chunk38,Deep learning [39],Deep learning,201
+doc2_chunk39,Deep learning [40],Deep learning,202
+doc2_chunk40,Deep learning [41],Deep learning,203
+doc2_chunk41,Deep learning [42],Deep learning,204
+doc2_chunk42,Deep learning [43],Deep learning,205
+doc2_chunk43,Deep learning [44],Deep learning,206
+doc2_chunk44,Deep learning [45],Deep learning,207
+doc2_chunk45,Deep learning [46],Deep learning,208
+doc2_chunk46,Deep learning [47],Deep learning,209
+doc2_chunk47,Deep learning [48],Deep learning,210
+doc2_chunk48,Deep learning [49],Deep learning,211
+doc2_chunk49,Deep learning [50],Deep learning,212
+doc2_chunk50,Deep learning [51],Deep learning,213
+doc2_chunk51,Deep learning [52],Deep learning,214
+doc2_chunk52,Deep learning [53],Deep learning,215
+doc2_chunk53,Deep learning [54],Deep learning,216
+doc2_chunk54,Deep learning [55],Deep learning,217
+doc2_chunk55,Deep learning [56],Deep learning,218
+doc2_chunk56,Deep learning [57],Deep learning,219
+doc2_chunk57,Deep learning [58],Deep learning,220
+doc2_chunk58,Deep learning [59],Deep learning,221
+doc2_chunk59,Deep learning [60],Deep learning,222
+doc2_chunk60,Deep learning [61],Deep learning,223
+doc2_chunk61,Deep learning [62],Deep learning,224
+doc2_chunk62,Deep learning [63],Deep learning,225
+doc3_chunk0,Neural network [1],Neural network,226
+doc3_chunk1,Neural network [2],Neural network,227
+doc3_chunk2,Neural network [3],Neural network,228
+doc3_chunk3,Neural network [4],Neural network,229
+doc3_chunk4,Neural network [5],Neural network,230
+doc3_chunk5,Neural network [6],Neural network,231
+doc4_chunk0,Python (programming language) [1],Python (programming language),232
+doc4_chunk1,Python (programming language) [2],Python (programming language),233
+doc4_chunk2,Python (programming language) [3],Python (programming language),234
+doc4_chunk3,Python (programming language) [4],Python (programming language),235
+doc4_chunk4,Python (programming language) [5],Python (programming language),236
+doc4_chunk5,Python (programming language) [6],Python (programming language),237
+doc4_chunk6,Python (programming language) [7],Python (programming language),238
+doc4_chunk7,Python (programming language) [8],Python (programming language),239
+doc4_chunk8,Python (programming language) [9],Python (programming language),240
+doc4_chunk9,Python (programming language) [10],Python (programming language),241
+doc4_chunk10,Python (programming language) [11],Python (programming language),242
+doc4_chunk11,Python (programming language) [12],Python (programming language),243
+doc4_chunk12,Python (programming language) [13],Python (programming language),244
+doc4_chunk13,Python (programming language) [14],Python (programming language),245
+doc4_chunk14,Python (programming language) [15],Python (programming language),246
+doc4_chunk15,Python (programming language) [16],Python (programming language),247
+doc4_chunk16,Python (programming language) [17],Python (programming language),248
+doc4_chunk17,Python (programming language) [18],Python (programming language),249
+doc4_chunk18,Python (programming language) [19],Python (programming language),250
+doc4_chunk19,Python (programming language) [20],Python (programming language),251
+doc4_chunk20,Python (programming language) [21],Python (programming language),252
+doc4_chunk21,Python (programming language) [22],Python (programming language),253
+doc4_chunk22,Python (programming language) [23],Python (programming language),254
+doc4_chunk23,Python (programming language) [24],Python (programming language),255
+doc4_chunk24,Python (programming language) [25],Python (programming language),256
+doc4_chunk25,Python (programming language) [26],Python (programming language),257
+doc4_chunk26,Python (programming language) [27],Python (programming language),258
+doc4_chunk27,Python (programming language) [28],Python (programming language),259
+doc4_chunk28,Python (programming language) [29],Python (programming language),260
+doc4_chunk29,Python (programming language) [30],Python (programming language),261
+doc4_chunk30,Python (programming language) [31],Python (programming language),262
+doc4_chunk31,Python (programming language) [32],Python (programming language),263
+doc4_chunk32,Python (programming language) [33],Python (programming language),264
+doc4_chunk33,Python (programming language) [34],Python (programming language),265
+doc4_chunk34,Python (programming language) [35],Python (programming language),266
+doc4_chunk35,Python (programming language) [36],Python (programming language),267
+doc4_chunk36,Python (programming language) [37],Python (programming language),268
+doc4_chunk37,Python (programming language) [38],Python (programming language),269
+doc4_chunk38,Python (programming language) [39],Python (programming language),270
+doc4_chunk39,Python (programming language) [40],Python (programming language),271
+doc4_chunk40,Python (programming language) [41],Python (programming language),272
+doc4_chunk41,Python (programming language) [42],Python (programming language),273
+doc4_chunk42,Python (programming language) [43],Python (programming language),274
+doc4_chunk43,Python (programming language) [44],Python (programming language),275
+doc4_chunk44,Python (programming language) [45],Python (programming language),276
+doc4_chunk45,Python (programming language) [46],Python (programming language),277
+doc4_chunk46,Python (programming language) [47],Python (programming language),278
+doc4_chunk47,Python (programming language) [48],Python (programming language),279
+doc5_chunk0,Computer science [1],Computer science,280
+doc5_chunk1,Computer science [2],Computer science,281
+doc5_chunk2,Computer science [3],Computer science,282
+doc5_chunk3,Computer science [4],Computer science,283
+doc5_chunk4,Computer science [5],Computer science,284
+doc5_chunk5,Computer science [6],Computer science,285
+doc5_chunk6,Computer science [7],Computer science,286
+doc5_chunk7,Computer science [8],Computer science,287
+doc5_chunk8,Computer science [9],Computer science,288
+doc5_chunk9,Computer science [10],Computer science,289
+doc5_chunk10,Computer science [11],Computer science,290
+doc5_chunk11,Computer science [12],Computer science,291
+doc5_chunk12,Computer science [13],Computer science,292
+doc5_chunk13,Computer science [14],Computer science,293
+doc5_chunk14,Computer science [15],Computer science,294
+doc5_chunk15,Computer science [16],Computer science,295
+doc5_chunk16,Computer science [17],Computer science,296
+doc5_chunk17,Computer science [18],Computer science,297
+doc5_chunk18,Computer science [19],Computer science,298
+doc5_chunk19,Computer science [20],Computer science,299
+doc5_chunk20,Computer science [21],Computer science,300
+doc5_chunk21,Computer science [22],Computer science,301
+doc5_chunk22,Computer science [23],Computer science,302
+doc5_chunk23,Computer science [24],Computer science,303
+doc5_chunk24,Computer science [25],Computer science,304
+doc5_chunk25,Computer science [26],Computer science,305
+doc5_chunk26,Computer science [27],Computer science,306
+doc5_chunk27,Computer science [28],Computer science,307
+doc5_chunk28,Computer science [29],Computer science,308
+doc5_chunk29,Computer science [30],Computer science,309
+doc5_chunk30,Computer science [31],Computer science,310
+doc5_chunk31,Computer science [32],Computer science,311
+doc6_chunk0,Data science [1],Data science,312
+doc6_chunk1,Data science [2],Data science,313
+doc6_chunk2,Data science [3],Data science,314
+doc6_chunk3,Data science [4],Data science,315
+doc6_chunk4,Data science [5],Data science,316
+doc6_chunk5,Data science [6],Data science,317
+doc6_chunk6,Data science [7],Data science,318
+doc6_chunk7,Data science [8],Data science,319
+doc6_chunk8,Data science [9],Data science,320
+doc6_chunk9,Data science [10],Data science,321
+doc6_chunk10,Data science [11],Data science,322
+doc7_chunk0,Big data [1],Big data,323
+doc7_chunk1,Big data [2],Big data,324
+doc7_chunk2,Big data [3],Big data,325
+doc7_chunk3,Big data [4],Big data,326
+doc7_chunk4,Big data [5],Big data,327
+doc7_chunk5,Big data [6],Big data,328
+doc7_chunk6,Big data [7],Big data,329
+doc7_chunk7,Big data [8],Big data,330
+doc7_chunk8,Big data [9],Big data,331
+doc7_chunk9,Big data [10],Big data,332
+doc7_chunk10,Big data [11],Big data,333
+doc7_chunk11,Big data [12],Big data,334
+doc7_chunk12,Big data [13],Big data,335
+doc7_chunk13,Big data [14],Big data,336
+doc7_chunk14,Big data [15],Big data,337
+doc7_chunk15,Big data [16],Big data,338
+doc7_chunk16,Big data [17],Big data,339
+doc7_chunk17,Big data [18],Big data,340
+doc7_chunk18,Big data [19],Big data,341
+doc7_chunk19,Big data [20],Big data,342
+doc7_chunk20,Big data [21],Big data,343
+doc7_chunk21,Big data [22],Big data,344
+doc7_chunk22,Big data [23],Big data,345
+doc7_chunk23,Big data [24],Big data,346
+doc7_chunk24,Big data [25],Big data,347
+doc7_chunk25,Big data [26],Big data,348
+doc7_chunk26,Big data [27],Big data,349
+doc7_chunk27,Big data [28],Big data,350
+doc7_chunk28,Big data [29],Big data,351
+doc7_chunk29,Big data [30],Big data,352
+doc7_chunk30,Big data [31],Big data,353
+doc7_chunk31,Big data [32],Big data,354
+doc7_chunk32,Big data [33],Big data,355
+doc7_chunk33,Big data [34],Big data,356
+doc7_chunk34,Big data [35],Big data,357
+doc7_chunk35,Big data [36],Big data,358
+doc7_chunk36,Big data [37],Big data,359
+doc7_chunk37,Big data [38],Big data,360
+doc7_chunk38,Big data [39],Big data,361
+doc7_chunk39,Big data [40],Big data,362
+doc7_chunk40,Big data [41],Big data,363
+doc7_chunk41,Big data [42],Big data,364
+doc7_chunk42,Big data [43],Big data,365
+doc7_chunk43,Big data [44],Big data,366
+doc7_chunk44,Big data [45],Big data,367
+doc7_chunk45,Big data [46],Big data,368
+doc7_chunk46,Big data [47],Big data,369
+doc7_chunk47,Big data [48],Big data,370
+doc7_chunk48,Big data [49],Big data,371
+doc7_chunk49,Big data [50],Big data,372
+doc7_chunk50,Big data [51],Big data,373
+doc7_chunk51,Big data [52],Big data,374
+doc7_chunk52,Big data [53],Big data,375
+doc7_chunk53,Big data [54],Big data,376
+doc7_chunk54,Big data [55],Big data,377
+doc7_chunk55,Big data [56],Big data,378
+doc7_chunk56,Big data [57],Big data,379
+doc7_chunk57,Big data [58],Big data,380
+doc7_chunk58,Big data [59],Big data,381
+doc7_chunk59,Big data [60],Big data,382
+doc7_chunk60,Big data [61],Big data,383
+doc7_chunk61,Big data [62],Big data,384
+doc7_chunk62,Big data [63],Big data,385
+doc7_chunk63,Big data [64],Big data,386
+doc7_chunk64,Big data [65],Big data,387
+doc7_chunk65,Big data [66],Big data,388
+doc7_chunk66,Big data [67],Big data,389
+doc8_chunk0,Quantum computing [1],Quantum computing,390
+doc8_chunk1,Quantum computing [2],Quantum computing,391
+doc8_chunk2,Quantum computing [3],Quantum computing,392
+doc8_chunk3,Quantum computing [4],Quantum computing,393
+doc8_chunk4,Quantum computing [5],Quantum computing,394
+doc8_chunk5,Quantum computing [6],Quantum computing,395
+doc8_chunk6,Quantum computing [7],Quantum computing,396
+doc8_chunk7,Quantum computing [8],Quantum computing,397
+doc8_chunk8,Quantum computing [9],Quantum computing,398
+doc8_chunk9,Quantum computing [10],Quantum computing,399
+doc8_chunk10,Quantum computing [11],Quantum computing,400
+doc8_chunk11,Quantum computing [12],Quantum computing,401
+doc8_chunk12,Quantum computing [13],Quantum computing,402
+doc8_chunk13,Quantum computing [14],Quantum computing,403
+doc8_chunk14,Quantum computing [15],Quantum computing,404
+doc8_chunk15,Quantum computing [16],Quantum computing,405
+doc8_chunk16,Quantum computing [17],Quantum computing,406
+doc8_chunk17,Quantum computing [18],Quantum computing,407
+doc8_chunk18,Quantum computing [19],Quantum computing,408
+doc8_chunk19,Quantum computing [20],Quantum computing,409
+doc8_chunk20,Quantum computing [21],Quantum computing,410
+doc8_chunk21,Quantum computing [22],Quantum computing,411
+doc8_chunk22,Quantum computing [23],Quantum computing,412
+doc8_chunk23,Quantum computing [24],Quantum computing,413
+doc8_chunk24,Quantum computing [25],Quantum computing,414
+doc8_chunk25,Quantum computing [26],Quantum computing,415
+doc8_chunk26,Quantum computing [27],Quantum computing,416
+doc8_chunk27,Quantum computing [28],Quantum computing,417
+doc8_chunk28,Quantum computing [29],Quantum computing,418
+doc8_chunk29,Quantum computing [30],Quantum computing,419
+doc8_chunk30,Quantum computing [31],Quantum computing,420
+doc8_chunk31,Quantum computing [32],Quantum computing,421
+doc8_chunk32,Quantum computing [33],Quantum computing,422
+doc8_chunk33,Quantum computing [34],Quantum computing,423
+doc8_chunk34,Quantum computing [35],Quantum computing,424
+doc8_chunk35,Quantum computing [36],Quantum computing,425
+doc8_chunk36,Quantum computing [37],Quantum computing,426
+doc8_chunk37,Quantum computing [38],Quantum computing,427
+doc8_chunk38,Quantum computing [39],Quantum computing,428
+doc8_chunk39,Quantum computing [40],Quantum computing,429
+doc8_chunk40,Quantum computing [41],Quantum computing,430
+doc8_chunk41,Quantum computing [42],Quantum computing,431
+doc8_chunk42,Quantum computing [43],Quantum computing,432
+doc8_chunk43,Quantum computing [44],Quantum computing,433
+doc8_chunk44,Quantum computing [45],Quantum computing,434
+doc8_chunk45,Quantum computing [46],Quantum computing,435
+doc8_chunk46,Quantum computing [47],Quantum computing,436
+doc8_chunk47,Quantum computing [48],Quantum computing,437
+doc8_chunk48,Quantum computing [49],Quantum computing,438
+doc8_chunk49,Quantum computing [50],Quantum computing,439
+doc8_chunk50,Quantum computing [51],Quantum computing,440
+doc8_chunk51,Quantum computing [52],Quantum computing,441
+doc8_chunk52,Quantum computing [53],Quantum computing,442
+doc8_chunk53,Quantum computing [54],Quantum computing,443
+doc8_chunk54,Quantum computing [55],Quantum computing,444
+doc8_chunk55,Quantum computing [56],Quantum computing,445
+doc8_chunk56,Quantum computing [57],Quantum computing,446
+doc8_chunk57,Quantum computing [58],Quantum computing,447
+doc8_chunk58,Quantum computing [59],Quantum computing,448
+doc8_chunk59,Quantum computing [60],Quantum computing,449
+doc8_chunk60,Quantum computing [61],Quantum computing,450
+doc8_chunk61,Quantum computing [62],Quantum computing,451
+doc8_chunk62,Quantum computing [63],Quantum computing,452
+doc8_chunk63,Quantum computing [64],Quantum computing,453
+doc8_chunk64,Quantum computing [65],Quantum computing,454
+doc8_chunk65,Quantum computing [66],Quantum computing,455
+doc8_chunk66,Quantum computing [67],Quantum computing,456
+doc8_chunk67,Quantum computing [68],Quantum computing,457
+doc8_chunk68,Quantum computing [69],Quantum computing,458
+doc8_chunk69,Quantum computing [70],Quantum computing,459
+doc8_chunk70,Quantum computing [71],Quantum computing,460
+doc8_chunk71,Quantum computing [72],Quantum computing,461
+doc8_chunk72,Quantum computing [73],Quantum computing,462
+doc8_chunk73,Quantum computing [74],Quantum computing,463
+doc9_chunk0,Blockchain [1],Blockchain,464
+doc9_chunk1,Blockchain [2],Blockchain,465
+doc9_chunk2,Blockchain [3],Blockchain,466
+doc9_chunk3,Blockchain [4],Blockchain,467
+doc9_chunk4,Blockchain [5],Blockchain,468
+doc9_chunk5,Blockchain [6],Blockchain,469
+doc9_chunk6,Blockchain [7],Blockchain,470
+doc9_chunk7,Blockchain [8],Blockchain,471
+doc9_chunk8,Blockchain [9],Blockchain,472
+doc9_chunk9,Blockchain [10],Blockchain,473
+doc9_chunk10,Blockchain [11],Blockchain,474
+doc9_chunk11,Blockchain [12],Blockchain,475
+doc9_chunk12,Blockchain [13],Blockchain,476
+doc9_chunk13,Blockchain [14],Blockchain,477
+doc9_chunk14,Blockchain [15],Blockchain,478
+doc9_chunk15,Blockchain [16],Blockchain,479
+doc9_chunk16,Blockchain [17],Blockchain,480
+doc9_chunk17,Blockchain [18],Blockchain,481
+doc9_chunk18,Blockchain [19],Blockchain,482
+doc9_chunk19,Blockchain [20],Blockchain,483
+doc9_chunk20,Blockchain [21],Blockchain,484
+doc9_chunk21,Blockchain [22],Blockchain,485
+doc9_chunk22,Blockchain [23],Blockchain,486
+doc9_chunk23,Blockchain [24],Blockchain,487
+doc9_chunk24,Blockchain [25],Blockchain,488
+doc9_chunk25,Blockchain [26],Blockchain,489
+doc9_chunk26,Blockchain [27],Blockchain,490
+doc9_chunk27,Blockchain [28],Blockchain,491
+doc9_chunk28,Blockchain [29],Blockchain,492
+doc9_chunk29,Blockchain [30],Blockchain,493
+doc9_chunk30,Blockchain [31],Blockchain,494
+doc9_chunk31,Blockchain [32],Blockchain,495
+doc9_chunk32,Blockchain [33],Blockchain,496
+doc9_chunk33,Blockchain [34],Blockchain,497
+doc9_chunk34,Blockchain [35],Blockchain,498
+doc9_chunk35,Blockchain [36],Blockchain,499
+doc9_chunk36,Blockchain [37],Blockchain,500
+doc9_chunk37,Blockchain [38],Blockchain,501
+doc9_chunk38,Blockchain [39],Blockchain,502
+doc9_chunk39,Blockchain [40],Blockchain,503
+doc9_chunk40,Blockchain [41],Blockchain,504
+doc9_chunk41,Blockchain [42],Blockchain,505
+doc9_chunk42,Blockchain [43],Blockchain,506
+doc9_chunk43,Blockchain [44],Blockchain,507
+doc9_chunk44,Blockchain [45],Blockchain,508
+doc9_chunk45,Blockchain [46],Blockchain,509
+doc9_chunk46,Blockchain [47],Blockchain,510
+doc9_chunk47,Blockchain [48],Blockchain,511
+doc9_chunk48,Blockchain [49],Blockchain,512
+doc9_chunk49,Blockchain [50],Blockchain,513
+doc9_chunk50,Blockchain [51],Blockchain,514
+doc9_chunk51,Blockchain [52],Blockchain,515
+doc10_chunk0,Internet [1],Internet,516
+doc10_chunk1,Internet [2],Internet,517
+doc10_chunk2,Internet [3],Internet,518
+doc10_chunk3,Internet [4],Internet,519
+doc10_chunk4,Internet [5],Internet,520
+doc10_chunk5,Internet [6],Internet,521
+doc10_chunk6,Internet [7],Internet,522
+doc10_chunk7,Internet [8],Internet,523
+doc10_chunk8,Internet [9],Internet,524
+doc10_chunk9,Internet [10],Internet,525
+doc10_chunk10,Internet [11],Internet,526
+doc10_chunk11,Internet [12],Internet,527
+doc10_chunk12,Internet [13],Internet,528
+doc10_chunk13,Internet [14],Internet,529
+doc10_chunk14,Internet [15],Internet,530
+doc10_chunk15,Internet [16],Internet,531
+doc10_chunk16,Internet [17],Internet,532
+doc10_chunk17,Internet [18],Internet,533
+doc10_chunk18,Internet [19],Internet,534
+doc10_chunk19,Internet [20],Internet,535
+doc10_chunk20,Internet [21],Internet,536
+doc10_chunk21,Internet [22],Internet,537
+doc10_chunk22,Internet [23],Internet,538
+doc10_chunk23,Internet [24],Internet,539
+doc10_chunk24,Internet [25],Internet,540
+doc10_chunk25,Internet [26],Internet,541
+doc10_chunk26,Internet [27],Internet,542
+doc10_chunk27,Internet [28],Internet,543
+doc10_chunk28,Internet [29],Internet,544
+doc10_chunk29,Internet [30],Internet,545
+doc10_chunk30,Internet [31],Internet,546
+doc10_chunk31,Internet [32],Internet,547
+doc10_chunk32,Internet [33],Internet,548
+doc10_chunk33,Internet [34],Internet,549
+doc10_chunk34,Internet [35],Internet,550
+doc10_chunk35,Internet [36],Internet,551
+doc10_chunk36,Internet [37],Internet,552
+doc10_chunk37,Internet [38],Internet,553
+doc10_chunk38,Internet [39],Internet,554
+doc10_chunk39,Internet [40],Internet,555
+doc10_chunk40,Internet [41],Internet,556
+doc10_chunk41,Internet [42],Internet,557
+doc10_chunk42,Internet [43],Internet,558
+doc10_chunk43,Internet [44],Internet,559
+doc10_chunk44,Internet [45],Internet,560
+doc10_chunk45,Internet [46],Internet,561
+doc10_chunk46,Internet [47],Internet,562
+doc10_chunk47,Internet [48],Internet,563
+doc10_chunk48,Internet [49],Internet,564
+doc10_chunk49,Internet [50],Internet,565
+doc10_chunk50,Internet [51],Internet,566
+doc10_chunk51,Internet [52],Internet,567
+doc10_chunk52,Internet [53],Internet,568
+doc10_chunk53,Internet [54],Internet,569
+doc10_chunk54,Internet [55],Internet,570
+doc10_chunk55,Internet [56],Internet,571
+doc10_chunk56,Internet [57],Internet,572
+doc10_chunk57,Internet [58],Internet,573
+doc10_chunk58,Internet [59],Internet,574
+doc10_chunk59,Internet [60],Internet,575
+doc10_chunk60,Internet [61],Internet,576
+doc11_chunk0,World Wide Web [1],World Wide Web,577
+doc11_chunk1,World Wide Web [2],World Wide Web,578
+doc11_chunk2,World Wide Web [3],World Wide Web,579
+doc11_chunk3,World Wide Web [4],World Wide Web,580
+doc11_chunk4,World Wide Web [5],World Wide Web,581
+doc11_chunk5,World Wide Web [6],World Wide Web,582
+doc11_chunk6,World Wide Web [7],World Wide Web,583
+doc11_chunk7,World Wide Web [8],World Wide Web,584
+doc11_chunk8,World Wide Web [9],World Wide Web,585
+doc11_chunk9,World Wide Web [10],World Wide Web,586
+doc11_chunk10,World Wide Web [11],World Wide Web,587
+doc11_chunk11,World Wide Web [12],World Wide Web,588
+doc11_chunk12,World Wide Web [13],World Wide Web,589
+doc11_chunk13,World Wide Web [14],World Wide Web,590
+doc11_chunk14,World Wide Web [15],World Wide Web,591
+doc11_chunk15,World Wide Web [16],World Wide Web,592
+doc11_chunk16,World Wide Web [17],World Wide Web,593
+doc11_chunk17,World Wide Web [18],World Wide Web,594
+doc11_chunk18,World Wide Web [19],World Wide Web,595
+doc11_chunk19,World Wide Web [20],World Wide Web,596
+doc11_chunk20,World Wide Web [21],World Wide Web,597
+doc11_chunk21,World Wide Web [22],World Wide Web,598
+doc11_chunk22,World Wide Web [23],World Wide Web,599
+doc11_chunk23,World Wide Web [24],World Wide Web,600
+doc11_chunk24,World Wide Web [25],World Wide Web,601
+doc11_chunk25,World Wide Web [26],World Wide Web,602
+doc11_chunk26,World Wide Web [27],World Wide Web,603
+doc11_chunk27,World Wide Web [28],World Wide Web,604
+doc11_chunk28,World Wide Web [29],World Wide Web,605
+doc11_chunk29,World Wide Web [30],World Wide Web,606
+doc11_chunk30,World Wide Web [31],World Wide Web,607
+doc11_chunk31,World Wide Web [32],World Wide Web,608
+doc11_chunk32,World Wide Web [33],World Wide Web,609
+doc11_chunk33,World Wide Web [34],World Wide Web,610
+doc11_chunk34,World Wide Web [35],World Wide Web,611
+doc11_chunk35,World Wide Web [36],World Wide Web,612
+doc11_chunk36,World Wide Web [37],World Wide Web,613
+doc11_chunk37,World Wide Web [38],World Wide Web,614
+doc11_chunk38,World Wide Web [39],World Wide Web,615
+doc11_chunk39,World Wide Web [40],World Wide Web,616
+doc11_chunk40,World Wide Web [41],World Wide Web,617
+doc11_chunk41,World Wide Web [42],World Wide Web,618
+doc11_chunk42,World Wide Web [43],World Wide Web,619
+doc11_chunk43,World Wide Web [44],World Wide Web,620
+doc11_chunk44,World Wide Web [45],World Wide Web,621
+doc11_chunk45,World Wide Web [46],World Wide Web,622
+doc11_chunk46,World Wide Web [47],World Wide Web,623
+doc11_chunk47,World Wide Web [48],World Wide Web,624
+doc11_chunk48,World Wide Web [49],World Wide Web,625
+doc11_chunk49,World Wide Web [50],World Wide Web,626
+doc11_chunk50,World Wide Web [51],World Wide Web,627
+doc12_chunk0,Operating system [1],Operating system,628
+doc12_chunk1,Operating system [2],Operating system,629
+doc12_chunk2,Operating system [3],Operating system,630
+doc12_chunk3,Operating system [4],Operating system,631
+doc12_chunk4,Operating system [5],Operating system,632
+doc12_chunk5,Operating system [6],Operating system,633
+doc12_chunk6,Operating system [7],Operating system,634
+doc12_chunk7,Operating system [8],Operating system,635
+doc12_chunk8,Operating system [9],Operating system,636
+doc12_chunk9,Operating system [10],Operating system,637
+doc12_chunk10,Operating system [11],Operating system,638
+doc12_chunk11,Operating system [12],Operating system,639
+doc12_chunk12,Operating system [13],Operating system,640
+doc12_chunk13,Operating system [14],Operating system,641
+doc12_chunk14,Operating system [15],Operating system,642
+doc12_chunk15,Operating system [16],Operating system,643
+doc12_chunk16,Operating system [17],Operating system,644
+doc12_chunk17,Operating system [18],Operating system,645
+doc12_chunk18,Operating system [19],Operating system,646
+doc12_chunk19,Operating system [20],Operating system,647
+doc12_chunk20,Operating system [21],Operating system,648
+doc12_chunk21,Operating system [22],Operating system,649
+doc12_chunk22,Operating system [23],Operating system,650
+doc12_chunk23,Operating system [24],Operating system,651
+doc12_chunk24,Operating system [25],Operating system,652
+doc12_chunk25,Operating system [26],Operating system,653
+doc12_chunk26,Operating system [27],Operating system,654
+doc12_chunk27,Operating system [28],Operating system,655
+doc12_chunk28,Operating system [29],Operating system,656
+doc12_chunk29,Operating system [30],Operating system,657
+doc12_chunk30,Operating system [31],Operating system,658
+doc12_chunk31,Operating system [32],Operating system,659
+doc12_chunk32,Operating system [33],Operating system,660
+doc12_chunk33,Operating system [34],Operating system,661
+doc12_chunk34,Operating system [35],Operating system,662
+doc12_chunk35,Operating system [36],Operating system,663
+doc12_chunk36,Operating system [37],Operating system,664
+doc12_chunk37,Operating system [38],Operating system,665
+doc12_chunk38,Operating system [39],Operating system,666
+doc12_chunk39,Operating system [40],Operating system,667
+doc12_chunk40,Operating system [41],Operating system,668
+doc12_chunk41,Operating system [42],Operating system,669
+doc13_chunk0,Database [1],Database,670
+doc13_chunk1,Database [2],Database,671
+doc13_chunk2,Database [3],Database,672
+doc13_chunk3,Database [4],Database,673
+doc13_chunk4,Database [5],Database,674
+doc13_chunk5,Database [6],Database,675
+doc13_chunk6,Database [7],Database,676
+doc13_chunk7,Database [8],Database,677
+doc13_chunk8,Database [9],Database,678
+doc13_chunk9,Database [10],Database,679
+doc13_chunk10,Database [11],Database,680
+doc13_chunk11,Database [12],Database,681
+doc13_chunk12,Database [13],Database,682
+doc13_chunk13,Database [14],Database,683
+doc13_chunk14,Database [15],Database,684
+doc13_chunk15,Database [16],Database,685
+doc13_chunk16,Database [17],Database,686
+doc13_chunk17,Database [18],Database,687
+doc13_chunk18,Database [19],Database,688
+doc13_chunk19,Database [20],Database,689
+doc13_chunk20,Database [21],Database,690
+doc13_chunk21,Database [22],Database,691
+doc13_chunk22,Database [23],Database,692
+doc13_chunk23,Database [24],Database,693
+doc13_chunk24,Database [25],Database,694
+doc13_chunk25,Database [26],Database,695
+doc13_chunk26,Database [27],Database,696
+doc13_chunk27,Database [28],Database,697
+doc13_chunk28,Database [29],Database,698
+doc13_chunk29,Database [30],Database,699
+doc13_chunk30,Database [31],Database,700
+doc13_chunk31,Database [32],Database,701
+doc13_chunk32,Database [33],Database,702
+doc13_chunk33,Database [34],Database,703
+doc13_chunk34,Database [35],Database,704
+doc13_chunk35,Database [36],Database,705
+doc13_chunk36,Database [37],Database,706
+doc13_chunk37,Database [38],Database,707
+doc13_chunk38,Database [39],Database,708
+doc13_chunk39,Database [40],Database,709
+doc13_chunk40,Database [41],Database,710
+doc13_chunk41,Database [42],Database,711
+doc13_chunk42,Database [43],Database,712
+doc13_chunk43,Database [44],Database,713
+doc13_chunk44,Database [45],Database,714
+doc13_chunk45,Database [46],Database,715
+doc13_chunk46,Database [47],Database,716
+doc13_chunk47,Database [48],Database,717
+doc13_chunk48,Database [49],Database,718
+doc13_chunk49,Database [50],Database,719
+doc13_chunk50,Database [51],Database,720
+doc13_chunk51,Database [52],Database,721
+doc13_chunk52,Database [53],Database,722
+doc13_chunk53,Database [54],Database,723
+doc13_chunk54,Database [55],Database,724
+doc13_chunk55,Database [56],Database,725
+doc13_chunk56,Database [57],Database,726
+doc13_chunk57,Database [58],Database,727
+doc13_chunk58,Database [59],Database,728
+doc13_chunk59,Database [60],Database,729
+doc13_chunk60,Database [61],Database,730
+doc13_chunk61,Database [62],Database,731
+doc13_chunk62,Database [63],Database,732
+doc14_chunk0,Algorithm [1],Algorithm,733
+doc14_chunk1,Algorithm [2],Algorithm,734
+doc14_chunk2,Algorithm [3],Algorithm,735
+doc14_chunk3,Algorithm [4],Algorithm,736
+doc14_chunk4,Algorithm [5],Algorithm,737
+doc14_chunk5,Algorithm [6],Algorithm,738
+doc14_chunk6,Algorithm [7],Algorithm,739
+doc14_chunk7,Algorithm [8],Algorithm,740
+doc14_chunk8,Algorithm [9],Algorithm,741
+doc14_chunk9,Algorithm [10],Algorithm,742
+doc14_chunk10,Algorithm [11],Algorithm,743
+doc14_chunk11,Algorithm [12],Algorithm,744
+doc14_chunk12,Algorithm [13],Algorithm,745
+doc14_chunk13,Algorithm [14],Algorithm,746
+doc14_chunk14,Algorithm [15],Algorithm,747
+doc14_chunk15,Algorithm [16],Algorithm,748
+doc14_chunk16,Algorithm [17],Algorithm,749
+doc14_chunk17,Algorithm [18],Algorithm,750
+doc14_chunk18,Algorithm [19],Algorithm,751
+doc14_chunk19,Algorithm [20],Algorithm,752
+doc14_chunk20,Algorithm [21],Algorithm,753
+doc14_chunk21,Algorithm [22],Algorithm,754
+doc14_chunk22,Algorithm [23],Algorithm,755
+doc14_chunk23,Algorithm [24],Algorithm,756
+doc14_chunk24,Algorithm [25],Algorithm,757
+doc14_chunk25,Algorithm [26],Algorithm,758
+doc14_chunk26,Algorithm [27],Algorithm,759
+doc14_chunk27,Algorithm [28],Algorithm,760
+doc14_chunk28,Algorithm [29],Algorithm,761
+doc14_chunk29,Algorithm [30],Algorithm,762
+doc14_chunk30,Algorithm [31],Algorithm,763
+doc15_chunk0,Software engineering [1],Software engineering,764
+doc15_chunk1,Software engineering [2],Software engineering,765
+doc15_chunk2,Software engineering [3],Software engineering,766
+doc15_chunk3,Software engineering [4],Software engineering,767
+doc15_chunk4,Software engineering [5],Software engineering,768
+doc15_chunk5,Software engineering [6],Software engineering,769
+doc15_chunk6,Software engineering [7],Software engineering,770
+doc15_chunk7,Software engineering [8],Software engineering,771
+doc15_chunk8,Software engineering [9],Software engineering,772
+doc15_chunk9,Software engineering [10],Software engineering,773
+doc15_chunk10,Software engineering [11],Software engineering,774
+doc15_chunk11,Software engineering [12],Software engineering,775
+doc15_chunk12,Software engineering [13],Software engineering,776
+doc15_chunk13,Software engineering [14],Software engineering,777
+doc15_chunk14,Software engineering [15],Software engineering,778
+doc15_chunk15,Software engineering [16],Software engineering,779
+doc15_chunk16,Software engineering [17],Software engineering,780
+doc15_chunk17,Software engineering [18],Software engineering,781
+doc15_chunk18,Software engineering [19],Software engineering,782
+doc15_chunk19,Software engineering [20],Software engineering,783
+doc15_chunk20,Software engineering [21],Software engineering,784
+doc15_chunk21,Software engineering [22],Software engineering,785
+doc15_chunk22,Software engineering [23],Software engineering,786
+doc15_chunk23,Software engineering [24],Software engineering,787
+doc15_chunk24,Software engineering [25],Software engineering,788
+doc15_chunk25,Software engineering [26],Software engineering,789
+doc15_chunk26,Software engineering [27],Software engineering,790
+doc15_chunk27,Software engineering [28],Software engineering,791
+doc15_chunk28,Software engineering [29],Software engineering,792
+doc16_chunk0,Computer vision [1],Computer vision,793
+doc16_chunk1,Computer vision [2],Computer vision,794
+doc16_chunk2,Computer vision [3],Computer vision,795
+doc16_chunk3,Computer vision [4],Computer vision,796
+doc16_chunk4,Computer vision [5],Computer vision,797
+doc16_chunk5,Computer vision [6],Computer vision,798
+doc16_chunk6,Computer vision [7],Computer vision,799
+doc16_chunk7,Computer vision [8],Computer vision,800
+doc16_chunk8,Computer vision [9],Computer vision,801
+doc16_chunk9,Computer vision [10],Computer vision,802
+doc16_chunk10,Computer vision [11],Computer vision,803
+doc16_chunk11,Computer vision [12],Computer vision,804
+doc16_chunk12,Computer vision [13],Computer vision,805
+doc16_chunk13,Computer vision [14],Computer vision,806
+doc16_chunk14,Computer vision [15],Computer vision,807
+doc16_chunk15,Computer vision [16],Computer vision,808
+doc16_chunk16,Computer vision [17],Computer vision,809
+doc16_chunk17,Computer vision [18],Computer vision,810
+doc16_chunk18,Computer vision [19],Computer vision,811
+doc16_chunk19,Computer vision [20],Computer vision,812
+doc16_chunk20,Computer vision [21],Computer vision,813
+doc16_chunk21,Computer vision [22],Computer vision,814
+doc16_chunk22,Computer vision [23],Computer vision,815
+doc16_chunk23,Computer vision [24],Computer vision,816
+doc16_chunk24,Computer vision [25],Computer vision,817
+doc16_chunk25,Computer vision [26],Computer vision,818
+doc16_chunk26,Computer vision [27],Computer vision,819
+doc16_chunk27,Computer vision [28],Computer vision,820
+doc16_chunk28,Computer vision [29],Computer vision,821
+doc16_chunk29,Computer vision [30],Computer vision,822
+doc16_chunk30,Computer vision [31],Computer vision,823
+doc16_chunk31,Computer vision [32],Computer vision,824
+doc16_chunk32,Computer vision [33],Computer vision,825
+doc16_chunk33,Computer vision [34],Computer vision,826
+doc16_chunk34,Computer vision [35],Computer vision,827
+doc16_chunk35,Computer vision [36],Computer vision,828
+doc16_chunk36,Computer vision [37],Computer vision,829
+doc16_chunk37,Computer vision [38],Computer vision,830
+doc16_chunk38,Computer vision [39],Computer vision,831
+doc16_chunk39,Computer vision [40],Computer vision,832
+doc16_chunk40,Computer vision [41],Computer vision,833
+doc16_chunk41,Computer vision [42],Computer vision,834
+doc16_chunk42,Computer vision [43],Computer vision,835
+doc17_chunk0,Natural language processing [1],Natural language processing,836
+doc17_chunk1,Natural language processing [2],Natural language processing,837
+doc17_chunk2,Natural language processing [3],Natural language processing,838
+doc17_chunk3,Natural language processing [4],Natural language processing,839
+doc17_chunk4,Natural language processing [5],Natural language processing,840
+doc17_chunk5,Natural language processing [6],Natural language processing,841
+doc17_chunk6,Natural language processing [7],Natural language processing,842
+doc17_chunk7,Natural language processing [8],Natural language processing,843
+doc17_chunk8,Natural language processing [9],Natural language processing,844
+doc17_chunk9,Natural language processing [10],Natural language processing,845
+doc17_chunk10,Natural language processing [11],Natural language processing,846
+doc17_chunk11,Natural language processing [12],Natural language processing,847
+doc17_chunk12,Natural language processing [13],Natural language processing,848
+doc17_chunk13,Natural language processing [14],Natural language processing,849
+doc17_chunk14,Natural language processing [15],Natural language processing,850
+doc17_chunk15,Natural language processing [16],Natural language processing,851
+doc17_chunk16,Natural language processing [17],Natural language processing,852
+doc17_chunk17,Natural language processing [18],Natural language processing,853
+doc17_chunk18,Natural language processing [19],Natural language processing,854
+doc17_chunk19,Natural language processing [20],Natural language processing,855
+doc17_chunk20,Natural language processing [21],Natural language processing,856
+doc17_chunk21,Natural language processing [22],Natural language processing,857
+doc17_chunk22,Natural language processing [23],Natural language processing,858
+doc17_chunk23,Natural language processing [24],Natural language processing,859
+doc17_chunk24,Natural language processing [25],Natural language processing,860
+doc17_chunk25,Natural language processing [26],Natural language processing,861
+doc17_chunk26,Natural language processing [27],Natural language processing,862
+doc17_chunk27,Natural language processing [28],Natural language processing,863
+doc17_chunk28,Natural language processing [29],Natural language processing,864
+doc17_chunk29,Natural language processing [30],Natural language processing,865
+doc17_chunk30,Natural language processing [31],Natural language processing,866
+doc17_chunk31,Natural language processing [32],Natural language processing,867
+doc17_chunk32,Natural language processing [33],Natural language processing,868
+doc17_chunk33,Natural language processing [34],Natural language processing,869
+doc17_chunk34,Natural language processing [35],Natural language processing,870
+doc17_chunk35,Natural language processing [36],Natural language processing,871
+doc17_chunk36,Natural language processing [37],Natural language processing,872
+doc17_chunk37,Natural language processing [38],Natural language processing,873
+doc17_chunk38,Natural language processing [39],Natural language processing,874
+doc17_chunk39,Natural language processing [40],Natural language processing,875
+doc18_chunk0,Robotics [1],Robotics,876
+doc18_chunk1,Robotics [2],Robotics,877
+doc18_chunk2,Robotics [3],Robotics,878
+doc18_chunk3,Robotics [4],Robotics,879
+doc18_chunk4,Robotics [5],Robotics,880
+doc18_chunk5,Robotics [6],Robotics,881
+doc18_chunk6,Robotics [7],Robotics,882
+doc18_chunk7,Robotics [8],Robotics,883
+doc18_chunk8,Robotics [9],Robotics,884
+doc18_chunk9,Robotics [10],Robotics,885
+doc18_chunk10,Robotics [11],Robotics,886
+doc18_chunk11,Robotics [12],Robotics,887
+doc18_chunk12,Robotics [13],Robotics,888
+doc18_chunk13,Robotics [14],Robotics,889
+doc18_chunk14,Robotics [15],Robotics,890
+doc18_chunk15,Robotics [16],Robotics,891
+doc18_chunk16,Robotics [17],Robotics,892
+doc18_chunk17,Robotics [18],Robotics,893
+doc18_chunk18,Robotics [19],Robotics,894
+doc18_chunk19,Robotics [20],Robotics,895
+doc18_chunk20,Robotics [21],Robotics,896
+doc18_chunk21,Robotics [22],Robotics,897
+doc18_chunk22,Robotics [23],Robotics,898
+doc18_chunk23,Robotics [24],Robotics,899
+doc18_chunk24,Robotics [25],Robotics,900
+doc18_chunk25,Robotics [26],Robotics,901
+doc18_chunk26,Robotics [27],Robotics,902
+doc18_chunk27,Robotics [28],Robotics,903
+doc18_chunk28,Robotics [29],Robotics,904
+doc18_chunk29,Robotics [30],Robotics,905
+doc18_chunk30,Robotics [31],Robotics,906
+doc18_chunk31,Robotics [32],Robotics,907
+doc18_chunk32,Robotics [33],Robotics,908
+doc18_chunk33,Robotics [34],Robotics,909
+doc18_chunk34,Robotics [35],Robotics,910
+doc19_chunk0,Cloud computing [1],Cloud computing,911
+doc19_chunk1,Cloud computing [2],Cloud computing,912
+doc19_chunk2,Cloud computing [3],Cloud computing,913
+doc19_chunk3,Cloud computing [4],Cloud computing,914
+doc19_chunk4,Cloud computing [5],Cloud computing,915
+doc19_chunk5,Cloud computing [6],Cloud computing,916
+doc19_chunk6,Cloud computing [7],Cloud computing,917
+doc19_chunk7,Cloud computing [8],Cloud computing,918
+doc19_chunk8,Cloud computing [9],Cloud computing,919
+doc19_chunk9,Cloud computing [10],Cloud computing,920
+doc19_chunk10,Cloud computing [11],Cloud computing,921
+doc19_chunk11,Cloud computing [12],Cloud computing,922
+doc19_chunk12,Cloud computing [13],Cloud computing,923
+doc19_chunk13,Cloud computing [14],Cloud computing,924
+doc19_chunk14,Cloud computing [15],Cloud computing,925
+doc19_chunk15,Cloud computing [16],Cloud computing,926
+doc19_chunk16,Cloud computing [17],Cloud computing,927
+doc19_chunk17,Cloud computing [18],Cloud computing,928
+doc19_chunk18,Cloud computing [19],Cloud computing,929
+doc19_chunk19,Cloud computing [20],Cloud computing,930
+doc19_chunk20,Cloud computing [21],Cloud computing,931
+doc19_chunk21,Cloud computing [22],Cloud computing,932
+doc19_chunk22,Cloud computing [23],Cloud computing,933
+doc19_chunk23,Cloud computing [24],Cloud computing,934
+doc19_chunk24,Cloud computing [25],Cloud computing,935
+doc19_chunk25,Cloud computing [26],Cloud computing,936
+doc19_chunk26,Cloud computing [27],Cloud computing,937
+doc19_chunk27,Cloud computing [28],Cloud computing,938
+doc19_chunk28,Cloud computing [29],Cloud computing,939
+doc19_chunk29,Cloud computing [30],Cloud computing,940
+doc19_chunk30,Cloud computing [31],Cloud computing,941
+doc19_chunk31,Cloud computing [32],Cloud computing,942
+doc19_chunk32,Cloud computing [33],Cloud computing,943
+doc19_chunk33,Cloud computing [34],Cloud computing,944
+doc19_chunk34,Cloud computing [35],Cloud computing,945
+doc19_chunk35,Cloud computing [36],Cloud computing,946
+doc19_chunk36,Cloud computing [37],Cloud computing,947
+doc19_chunk37,Cloud computing [38],Cloud computing,948
+doc19_chunk38,Cloud computing [39],Cloud computing,949
+doc19_chunk39,Cloud computing [40],Cloud computing,950
+doc19_chunk40,Cloud computing [41],Cloud computing,951
+doc19_chunk41,Cloud computing [42],Cloud computing,952
+doc20_chunk0,Linux [1],Linux,953
+doc20_chunk1,Linux [2],Linux,954
+doc20_chunk2,Linux [3],Linux,955
+doc20_chunk3,Linux [4],Linux,956
+doc20_chunk4,Linux [5],Linux,957
+doc20_chunk5,Linux [6],Linux,958
+doc20_chunk6,Linux [7],Linux,959
+doc20_chunk7,Linux [8],Linux,960
+doc20_chunk8,Linux [9],Linux,961
+doc20_chunk9,Linux [10],Linux,962
+doc20_chunk10,Linux [11],Linux,963
+doc20_chunk11,Linux [12],Linux,964
+doc20_chunk12,Linux [13],Linux,965
+doc20_chunk13,Linux [14],Linux,966
+doc20_chunk14,Linux [15],Linux,967
+doc20_chunk15,Linux [16],Linux,968
+doc20_chunk16,Linux [17],Linux,969
+doc20_chunk17,Linux [18],Linux,970
+doc20_chunk18,Linux [19],Linux,971
+doc20_chunk19,Linux [20],Linux,972
+doc20_chunk20,Linux [21],Linux,973
+doc20_chunk21,Linux [22],Linux,974
+doc20_chunk22,Linux [23],Linux,975
+doc20_chunk23,Linux [24],Linux,976
+doc20_chunk24,Linux [25],Linux,977
+doc20_chunk25,Linux [26],Linux,978
+doc20_chunk26,Linux [27],Linux,979
+doc20_chunk27,Linux [28],Linux,980
+doc20_chunk28,Linux [29],Linux,981
+doc20_chunk29,Linux [30],Linux,982
+doc20_chunk30,Linux [31],Linux,983
+doc20_chunk31,Linux [32],Linux,984
+doc20_chunk32,Linux [33],Linux,985
+doc20_chunk33,Linux [34],Linux,986
+doc20_chunk34,Linux [35],Linux,987
+doc20_chunk35,Linux [36],Linux,988
+doc20_chunk36,Linux [37],Linux,989
+doc20_chunk37,Linux [38],Linux,990
+doc20_chunk38,Linux [39],Linux,991
+doc20_chunk39,Linux [40],Linux,992
+doc20_chunk40,Linux [41],Linux,993
+doc20_chunk41,Linux [42],Linux,994
+doc20_chunk42,Linux [43],Linux,995
+doc20_chunk43,Linux [44],Linux,996
+doc20_chunk44,Linux [45],Linux,997
+doc20_chunk45,Linux [46],Linux,998
+doc20_chunk46,Linux [47],Linux,999
+doc20_chunk47,Linux [48],Linux,1000
+doc20_chunk48,Linux [49],Linux,1001
+doc21_chunk0,Microsoft Windows [1],Microsoft Windows,1002
+doc21_chunk1,Microsoft Windows [2],Microsoft Windows,1003
+doc21_chunk2,Microsoft Windows [3],Microsoft Windows,1004
+doc21_chunk3,Microsoft Windows [4],Microsoft Windows,1005
+doc21_chunk4,Microsoft Windows [5],Microsoft Windows,1006
+doc21_chunk5,Microsoft Windows [6],Microsoft Windows,1007
+doc21_chunk6,Microsoft Windows [7],Microsoft Windows,1008
+doc21_chunk7,Microsoft Windows [8],Microsoft Windows,1009
+doc21_chunk8,Microsoft Windows [9],Microsoft Windows,1010
+doc21_chunk9,Microsoft Windows [10],Microsoft Windows,1011
+doc21_chunk10,Microsoft Windows [11],Microsoft Windows,1012
+doc21_chunk11,Microsoft Windows [12],Microsoft Windows,1013
+doc21_chunk12,Microsoft Windows [13],Microsoft Windows,1014
+doc21_chunk13,Microsoft Windows [14],Microsoft Windows,1015
+doc21_chunk14,Microsoft Windows [15],Microsoft Windows,1016
+doc21_chunk15,Microsoft Windows [16],Microsoft Windows,1017
+doc21_chunk16,Microsoft Windows [17],Microsoft Windows,1018
+doc21_chunk17,Microsoft Windows [18],Microsoft Windows,1019
+doc21_chunk18,Microsoft Windows [19],Microsoft Windows,1020
+doc21_chunk19,Microsoft Windows [20],Microsoft Windows,1021
+doc21_chunk20,Microsoft Windows [21],Microsoft Windows,1022
+doc21_chunk21,Microsoft Windows [22],Microsoft Windows,1023
+doc21_chunk22,Microsoft Windows [23],Microsoft Windows,1024
+doc21_chunk23,Microsoft Windows [24],Microsoft Windows,1025
+doc21_chunk24,Microsoft Windows [25],Microsoft Windows,1026
+doc21_chunk25,Microsoft Windows [26],Microsoft Windows,1027
+doc21_chunk26,Microsoft Windows [27],Microsoft Windows,1028
+doc21_chunk27,Microsoft Windows [28],Microsoft Windows,1029
+doc21_chunk28,Microsoft Windows [29],Microsoft Windows,1030
+doc21_chunk29,Microsoft Windows [30],Microsoft Windows,1031
+doc21_chunk30,Microsoft Windows [31],Microsoft Windows,1032
+doc21_chunk31,Microsoft Windows [32],Microsoft Windows,1033
+doc21_chunk32,Microsoft Windows [33],Microsoft Windows,1034
+doc21_chunk33,Microsoft Windows [34],Microsoft Windows,1035
+doc21_chunk34,Microsoft Windows [35],Microsoft Windows,1036
+doc21_chunk35,Microsoft Windows [36],Microsoft Windows,1037
+doc21_chunk36,Microsoft Windows [37],Microsoft Windows,1038
+doc21_chunk37,Microsoft Windows [38],Microsoft Windows,1039
+doc21_chunk38,Microsoft Windows [39],Microsoft Windows,1040
+doc21_chunk39,Microsoft Windows [40],Microsoft Windows,1041
+doc21_chunk40,Microsoft Windows [41],Microsoft Windows,1042
+doc21_chunk41,Microsoft Windows [42],Microsoft Windows,1043
+doc21_chunk42,Microsoft Windows [43],Microsoft Windows,1044
+doc21_chunk43,Microsoft Windows [44],Microsoft Windows,1045
+doc21_chunk44,Microsoft Windows [45],Microsoft Windows,1046
+doc21_chunk45,Microsoft Windows [46],Microsoft Windows,1047
+doc21_chunk46,Microsoft Windows [47],Microsoft Windows,1048
+doc21_chunk47,Microsoft Windows [48],Microsoft Windows,1049
+doc22_chunk0,MacOS [1],MacOS,1050
+doc22_chunk1,MacOS [2],MacOS,1051
+doc22_chunk2,MacOS [3],MacOS,1052
+doc22_chunk3,MacOS [4],MacOS,1053
+doc22_chunk4,MacOS [5],MacOS,1054
+doc22_chunk5,MacOS [6],MacOS,1055
+doc22_chunk6,MacOS [7],MacOS,1056
+doc22_chunk7,MacOS [8],MacOS,1057
+doc22_chunk8,MacOS [9],MacOS,1058
+doc22_chunk9,MacOS [10],MacOS,1059
+doc22_chunk10,MacOS [11],MacOS,1060
+doc22_chunk11,MacOS [12],MacOS,1061
+doc22_chunk12,MacOS [13],MacOS,1062
+doc22_chunk13,MacOS [14],MacOS,1063
+doc22_chunk14,MacOS [15],MacOS,1064
+doc22_chunk15,MacOS [16],MacOS,1065
+doc22_chunk16,MacOS [17],MacOS,1066
+doc22_chunk17,MacOS [18],MacOS,1067
+doc22_chunk18,MacOS [19],MacOS,1068
+doc22_chunk19,MacOS [20],MacOS,1069
+doc22_chunk20,MacOS [21],MacOS,1070
+doc22_chunk21,MacOS [22],MacOS,1071
+doc22_chunk22,MacOS [23],MacOS,1072
+doc22_chunk23,MacOS [24],MacOS,1073
+doc22_chunk24,MacOS [25],MacOS,1074
+doc22_chunk25,MacOS [26],MacOS,1075
+doc22_chunk26,MacOS [27],MacOS,1076
+doc22_chunk27,MacOS [28],MacOS,1077
+doc22_chunk28,MacOS [29],MacOS,1078
+doc22_chunk29,MacOS [30],MacOS,1079
+doc22_chunk30,MacOS [31],MacOS,1080
+doc22_chunk31,MacOS [32],MacOS,1081
+doc22_chunk32,MacOS [33],MacOS,1082
+doc22_chunk33,MacOS [34],MacOS,1083
+doc22_chunk34,MacOS [35],MacOS,1084
+doc22_chunk35,MacOS [36],MacOS,1085
+doc22_chunk36,MacOS [37],MacOS,1086
+doc22_chunk37,MacOS [38],MacOS,1087
+doc22_chunk38,MacOS [39],MacOS,1088
+doc22_chunk39,MacOS [40],MacOS,1089
+doc22_chunk40,MacOS [41],MacOS,1090
+doc22_chunk41,MacOS [42],MacOS,1091
+doc22_chunk42,MacOS [43],MacOS,1092
+doc22_chunk43,MacOS [44],MacOS,1093
+doc22_chunk44,MacOS [45],MacOS,1094
+doc22_chunk45,MacOS [46],MacOS,1095
+doc22_chunk46,MacOS [47],MacOS,1096
+doc22_chunk47,MacOS [48],MacOS,1097
+doc22_chunk48,MacOS [49],MacOS,1098
+doc22_chunk49,MacOS [50],MacOS,1099
+doc22_chunk50,MacOS [51],MacOS,1100
+doc22_chunk51,MacOS [52],MacOS,1101
+doc22_chunk52,MacOS [53],MacOS,1102
+doc22_chunk53,MacOS [54],MacOS,1103
+doc22_chunk54,MacOS [55],MacOS,1104
+doc22_chunk55,MacOS [56],MacOS,1105
+doc22_chunk56,MacOS [57],MacOS,1106
+doc22_chunk57,MacOS [58],MacOS,1107
+doc22_chunk58,MacOS [59],MacOS,1108
+doc22_chunk59,MacOS [60],MacOS,1109
+doc22_chunk60,MacOS [61],MacOS,1110
+doc22_chunk61,MacOS [62],MacOS,1111
+doc22_chunk62,MacOS [63],MacOS,1112
+doc22_chunk63,MacOS [64],MacOS,1113
+doc22_chunk64,MacOS [65],MacOS,1114
+doc22_chunk65,MacOS [66],MacOS,1115
+doc22_chunk66,MacOS [67],MacOS,1116
+doc22_chunk67,MacOS [68],MacOS,1117
+doc22_chunk68,MacOS [69],MacOS,1118
+doc22_chunk69,MacOS [70],MacOS,1119
+doc22_chunk70,MacOS [71],MacOS,1120
+doc22_chunk71,MacOS [72],MacOS,1121
+doc23_chunk0,Mobile computing [1],Mobile computing,1122
+doc23_chunk1,Mobile computing [2],Mobile computing,1123
+doc23_chunk2,Mobile computing [3],Mobile computing,1124
+doc23_chunk3,Mobile computing [4],Mobile computing,1125
+doc23_chunk4,Mobile computing [5],Mobile computing,1126
+doc23_chunk5,Mobile computing [6],Mobile computing,1127
+doc23_chunk6,Mobile computing [7],Mobile computing,1128
+doc23_chunk7,Mobile computing [8],Mobile computing,1129
+doc23_chunk8,Mobile computing [9],Mobile computing,1130
+doc23_chunk9,Mobile computing [10],Mobile computing,1131
+doc23_chunk10,Mobile computing [11],Mobile computing,1132
+doc23_chunk11,Mobile computing [12],Mobile computing,1133
+doc23_chunk12,Mobile computing [13],Mobile computing,1134
+doc23_chunk13,Mobile computing [14],Mobile computing,1135
+doc23_chunk14,Mobile computing [15],Mobile computing,1136
+doc23_chunk15,Mobile computing [16],Mobile computing,1137
+doc23_chunk16,Mobile computing [17],Mobile computing,1138
+doc24_chunk0,Internet of things [1],Internet of things,1139
+doc24_chunk1,Internet of things [2],Internet of things,1140
+doc24_chunk2,Internet of things [3],Internet of things,1141
+doc24_chunk3,Internet of things [4],Internet of things,1142
+doc24_chunk4,Internet of things [5],Internet of things,1143
+doc24_chunk5,Internet of things [6],Internet of things,1144
+doc24_chunk6,Internet of things [7],Internet of things,1145
+doc24_chunk7,Internet of things [8],Internet of things,1146
+doc24_chunk8,Internet of things [9],Internet of things,1147
+doc24_chunk9,Internet of things [10],Internet of things,1148
+doc24_chunk10,Internet of things [11],Internet of things,1149
+doc24_chunk11,Internet of things [12],Internet of things,1150
+doc24_chunk12,Internet of things [13],Internet of things,1151
+doc24_chunk13,Internet of things [14],Internet of things,1152
+doc24_chunk14,Internet of things [15],Internet of things,1153
+doc24_chunk15,Internet of things [16],Internet of things,1154
+doc24_chunk16,Internet of things [17],Internet of things,1155
+doc24_chunk17,Internet of things [18],Internet of things,1156
+doc24_chunk18,Internet of things [19],Internet of things,1157
+doc24_chunk19,Internet of things [20],Internet of things,1158
+doc24_chunk20,Internet of things [21],Internet of things,1159
+doc24_chunk21,Internet of things [22],Internet of things,1160
+doc24_chunk22,Internet of things [23],Internet of things,1161
+doc24_chunk23,Internet of things [24],Internet of things,1162
+doc24_chunk24,Internet of things [25],Internet of things,1163
+doc24_chunk25,Internet of things [26],Internet of things,1164
+doc24_chunk26,Internet of things [27],Internet of things,1165
+doc24_chunk27,Internet of things [28],Internet of things,1166
+doc24_chunk28,Internet of things [29],Internet of things,1167
+doc24_chunk29,Internet of things [30],Internet of things,1168
+doc24_chunk30,Internet of things [31],Internet of things,1169
+doc24_chunk31,Internet of things [32],Internet of things,1170
+doc24_chunk32,Internet of things [33],Internet of things,1171
+doc24_chunk33,Internet of things [34],Internet of things,1172
+doc24_chunk34,Internet of things [35],Internet of things,1173
+doc24_chunk35,Internet of things [36],Internet of things,1174
+doc24_chunk36,Internet of things [37],Internet of things,1175
+doc24_chunk37,Internet of things [38],Internet of things,1176
+doc24_chunk38,Internet of things [39],Internet of things,1177
+doc24_chunk39,Internet of things [40],Internet of things,1178
+doc24_chunk40,Internet of things [41],Internet of things,1179
+doc24_chunk41,Internet of things [42],Internet of things,1180
+doc24_chunk42,Internet of things [43],Internet of things,1181
+doc24_chunk43,Internet of things [44],Internet of things,1182
+doc24_chunk44,Internet of things [45],Internet of things,1183
+doc24_chunk45,Internet of things [46],Internet of things,1184
+doc24_chunk46,Internet of things [47],Internet of things,1185
+doc24_chunk47,Internet of things [48],Internet of things,1186
+doc24_chunk48,Internet of things [49],Internet of things,1187
+doc24_chunk49,Internet of things [50],Internet of things,1188
+doc24_chunk50,Internet of things [51],Internet of things,1189
+doc24_chunk51,Internet of things [52],Internet of things,1190
+doc24_chunk52,Internet of things [53],Internet of things,1191
+doc24_chunk53,Internet of things [54],Internet of things,1192
+doc24_chunk54,Internet of things [55],Internet of things,1193
+doc24_chunk55,Internet of things [56],Internet of things,1194
+doc24_chunk56,Internet of things [57],Internet of things,1195
+doc24_chunk57,Internet of things [58],Internet of things,1196
+doc24_chunk58,Internet of things [59],Internet of things,1197
+doc24_chunk59,Internet of things [60],Internet of things,1198
+doc24_chunk60,Internet of things [61],Internet of things,1199
+doc24_chunk61,Internet of things [62],Internet of things,1200
+doc24_chunk62,Internet of things [63],Internet of things,1201
+doc24_chunk63,Internet of things [64],Internet of things,1202
+doc24_chunk64,Internet of things [65],Internet of things,1203
+doc24_chunk65,Internet of things [66],Internet of things,1204
+doc24_chunk66,Internet of things [67],Internet of things,1205
+doc24_chunk67,Internet of things [68],Internet of things,1206
+doc24_chunk68,Internet of things [69],Internet of things,1207
+doc24_chunk69,Internet of things [70],Internet of things,1208
+doc24_chunk70,Internet of things [71],Internet of things,1209
+doc24_chunk71,Internet of things [72],Internet of things,1210
+doc24_chunk72,Internet of things [73],Internet of things,1211
+doc24_chunk73,Internet of things [74],Internet of things,1212
+doc24_chunk74,Internet of things [75],Internet of things,1213
+doc24_chunk75,Internet of things [76],Internet of things,1214
+doc24_chunk76,Internet of things [77],Internet of things,1215
+doc24_chunk77,Internet of things [78],Internet of things,1216
+doc24_chunk78,Internet of things [79],Internet of things,1217
+doc24_chunk79,Internet of things [80],Internet of things,1218
+doc24_chunk80,Internet of things [81],Internet of things,1219
+doc24_chunk81,Internet of things [82],Internet of things,1220
+doc24_chunk82,Internet of things [83],Internet of things,1221
+doc24_chunk83,Internet of things [84],Internet of things,1222
+doc24_chunk84,Internet of things [85],Internet of things,1223
+doc24_chunk85,Internet of things [86],Internet of things,1224
+doc24_chunk86,Internet of things [87],Internet of things,1225
+doc24_chunk87,Internet of things [88],Internet of things,1226
+doc24_chunk88,Internet of things [89],Internet of things,1227
+doc24_chunk89,Internet of things [90],Internet of things,1228
+doc24_chunk90,Internet of things [91],Internet of things,1229
+doc24_chunk91,Internet of things [92],Internet of things,1230
+doc24_chunk92,Internet of things [93],Internet of things,1231
+doc24_chunk93,Internet of things [94],Internet of things,1232
+doc24_chunk94,Internet of things [95],Internet of things,1233
+doc25_chunk0,Computer security [1],Computer security,1234
+doc25_chunk1,Computer security [2],Computer security,1235
+doc25_chunk2,Computer security [3],Computer security,1236
+doc25_chunk3,Computer security [4],Computer security,1237
+doc25_chunk4,Computer security [5],Computer security,1238
+doc25_chunk5,Computer security [6],Computer security,1239
+doc25_chunk6,Computer security [7],Computer security,1240
+doc25_chunk7,Computer security [8],Computer security,1241
+doc25_chunk8,Computer security [9],Computer security,1242
+doc25_chunk9,Computer security [10],Computer security,1243
+doc25_chunk10,Computer security [11],Computer security,1244
+doc25_chunk11,Computer security [12],Computer security,1245
+doc25_chunk12,Computer security [13],Computer security,1246
+doc25_chunk13,Computer security [14],Computer security,1247
+doc25_chunk14,Computer security [15],Computer security,1248
+doc25_chunk15,Computer security [16],Computer security,1249
+doc25_chunk16,Computer security [17],Computer security,1250
+doc25_chunk17,Computer security [18],Computer security,1251
+doc25_chunk18,Computer security [19],Computer security,1252
+doc25_chunk19,Computer security [20],Computer security,1253
+doc25_chunk20,Computer security [21],Computer security,1254
+doc25_chunk21,Computer security [22],Computer security,1255
+doc25_chunk22,Computer security [23],Computer security,1256
+doc25_chunk23,Computer security [24],Computer security,1257
+doc25_chunk24,Computer security [25],Computer security,1258
+doc25_chunk25,Computer security [26],Computer security,1259
+doc25_chunk26,Computer security [27],Computer security,1260
+doc25_chunk27,Computer security [28],Computer security,1261
+doc25_chunk28,Computer security [29],Computer security,1262
+doc25_chunk29,Computer security [30],Computer security,1263
+doc25_chunk30,Computer security [31],Computer security,1264
+doc25_chunk31,Computer security [32],Computer security,1265
+doc25_chunk32,Computer security [33],Computer security,1266
+doc25_chunk33,Computer security [34],Computer security,1267
+doc25_chunk34,Computer security [35],Computer security,1268
+doc25_chunk35,Computer security [36],Computer security,1269
+doc25_chunk36,Computer security [37],Computer security,1270
+doc25_chunk37,Computer security [38],Computer security,1271
+doc25_chunk38,Computer security [39],Computer security,1272
+doc25_chunk39,Computer security [40],Computer security,1273
+doc25_chunk40,Computer security [41],Computer security,1274
+doc25_chunk41,Computer security [42],Computer security,1275
+doc25_chunk42,Computer security [43],Computer security,1276
+doc25_chunk43,Computer security [44],Computer security,1277
+doc25_chunk44,Computer security [45],Computer security,1278
+doc25_chunk45,Computer security [46],Computer security,1279
+doc25_chunk46,Computer security [47],Computer security,1280
+doc25_chunk47,Computer security [48],Computer security,1281
+doc25_chunk48,Computer security [49],Computer security,1282
+doc25_chunk49,Computer security [50],Computer security,1283
+doc25_chunk50,Computer security [51],Computer security,1284
+doc25_chunk51,Computer security [52],Computer security,1285
+doc25_chunk52,Computer security [53],Computer security,1286
+doc25_chunk53,Computer security [54],Computer security,1287
+doc25_chunk54,Computer security [55],Computer security,1288
+doc25_chunk55,Computer security [56],Computer security,1289
+doc25_chunk56,Computer security [57],Computer security,1290
+doc25_chunk57,Computer security [58],Computer security,1291
+doc25_chunk58,Computer security [59],Computer security,1292
+doc25_chunk59,Computer security [60],Computer security,1293
+doc25_chunk60,Computer security [61],Computer security,1294
+doc25_chunk61,Computer security [62],Computer security,1295
+doc25_chunk62,Computer security [63],Computer security,1296
+doc25_chunk63,Computer security [64],Computer security,1297
+doc25_chunk64,Computer security [65],Computer security,1298
+doc25_chunk65,Computer security [66],Computer security,1299
+doc25_chunk66,Computer security [67],Computer security,1300
+doc25_chunk67,Computer security [68],Computer security,1301
+doc25_chunk68,Computer security [69],Computer security,1302
+doc25_chunk69,Computer security [70],Computer security,1303
+doc25_chunk70,Computer security [71],Computer security,1304
+doc25_chunk71,Computer security [72],Computer security,1305
+doc25_chunk72,Computer security [73],Computer security,1306
+doc25_chunk73,Computer security [74],Computer security,1307
+doc25_chunk74,Computer security [75],Computer security,1308
+doc25_chunk75,Computer security [76],Computer security,1309
+doc25_chunk76,Computer security [77],Computer security,1310
+doc25_chunk77,Computer security [78],Computer security,1311
+doc25_chunk78,Computer security [79],Computer security,1312
+doc25_chunk79,Computer security [80],Computer security,1313
+doc25_chunk80,Computer security [81],Computer security,1314
+doc25_chunk81,Computer security [82],Computer security,1315
+doc25_chunk82,Computer security [83],Computer security,1316
+doc25_chunk83,Computer security [84],Computer security,1317
+doc25_chunk84,Computer security [85],Computer security,1318
+doc25_chunk85,Computer security [86],Computer security,1319
+doc25_chunk86,Computer security [87],Computer security,1320
+doc25_chunk87,Computer security [88],Computer security,1321
+doc25_chunk88,Computer security [89],Computer security,1322
+doc25_chunk89,Computer security [90],Computer security,1323
+doc25_chunk90,Computer security [91],Computer security,1324
+doc25_chunk91,Computer security [92],Computer security,1325
+doc25_chunk92,Computer security [93],Computer security,1326
+doc25_chunk93,Computer security [94],Computer security,1327
+doc25_chunk94,Computer security [95],Computer security,1328
+doc25_chunk95,Computer security [96],Computer security,1329
+doc25_chunk96,Computer security [97],Computer security,1330
+doc25_chunk97,Computer security [98],Computer security,1331
+doc25_chunk98,Computer security [99],Computer security,1332
+doc25_chunk99,Computer security [100],Computer security,1333
+doc25_chunk100,Computer security [101],Computer security,1334
+doc25_chunk101,Computer security [102],Computer security,1335
+doc25_chunk102,Computer security [103],Computer security,1336
+doc25_chunk103,Computer security [104],Computer security,1337
+doc25_chunk104,Computer security [105],Computer security,1338
+doc25_chunk105,Computer security [106],Computer security,1339
+doc25_chunk106,Computer security [107],Computer security,1340
+doc25_chunk107,Computer security [108],Computer security,1341
+doc25_chunk108,Computer security [109],Computer security,1342
+doc25_chunk109,Computer security [110],Computer security,1343
+doc26_chunk0,Cryptography [1],Cryptography,1344
+doc26_chunk1,Cryptography [2],Cryptography,1345
+doc26_chunk2,Cryptography [3],Cryptography,1346
+doc26_chunk3,Cryptography [4],Cryptography,1347
+doc26_chunk4,Cryptography [5],Cryptography,1348
+doc26_chunk5,Cryptography [6],Cryptography,1349
+doc26_chunk6,Cryptography [7],Cryptography,1350
+doc26_chunk7,Cryptography [8],Cryptography,1351
+doc26_chunk8,Cryptography [9],Cryptography,1352
+doc26_chunk9,Cryptography [10],Cryptography,1353
+doc26_chunk10,Cryptography [11],Cryptography,1354
+doc26_chunk11,Cryptography [12],Cryptography,1355
+doc26_chunk12,Cryptography [13],Cryptography,1356
+doc26_chunk13,Cryptography [14],Cryptography,1357
+doc26_chunk14,Cryptography [15],Cryptography,1358
+doc26_chunk15,Cryptography [16],Cryptography,1359
+doc26_chunk16,Cryptography [17],Cryptography,1360
+doc26_chunk17,Cryptography [18],Cryptography,1361
+doc26_chunk18,Cryptography [19],Cryptography,1362
+doc26_chunk19,Cryptography [20],Cryptography,1363
+doc26_chunk20,Cryptography [21],Cryptography,1364
+doc26_chunk21,Cryptography [22],Cryptography,1365
+doc26_chunk22,Cryptography [23],Cryptography,1366
+doc26_chunk23,Cryptography [24],Cryptography,1367
+doc26_chunk24,Cryptography [25],Cryptography,1368
+doc26_chunk25,Cryptography [26],Cryptography,1369
+doc26_chunk26,Cryptography [27],Cryptography,1370
+doc26_chunk27,Cryptography [28],Cryptography,1371
+doc26_chunk28,Cryptography [29],Cryptography,1372
+doc26_chunk29,Cryptography [30],Cryptography,1373
+doc26_chunk30,Cryptography [31],Cryptography,1374
+doc26_chunk31,Cryptography [32],Cryptography,1375
+doc26_chunk32,Cryptography [33],Cryptography,1376
+doc26_chunk33,Cryptography [34],Cryptography,1377
+doc26_chunk34,Cryptography [35],Cryptography,1378
+doc26_chunk35,Cryptography [36],Cryptography,1379
+doc26_chunk36,Cryptography [37],Cryptography,1380
+doc26_chunk37,Cryptography [38],Cryptography,1381
+doc26_chunk38,Cryptography [39],Cryptography,1382
+doc26_chunk39,Cryptography [40],Cryptography,1383
+doc26_chunk40,Cryptography [41],Cryptography,1384
+doc26_chunk41,Cryptography [42],Cryptography,1385
+doc26_chunk42,Cryptography [43],Cryptography,1386
+doc26_chunk43,Cryptography [44],Cryptography,1387
+doc26_chunk44,Cryptography [45],Cryptography,1388
+doc26_chunk45,Cryptography [46],Cryptography,1389
+doc26_chunk46,Cryptography [47],Cryptography,1390
+doc26_chunk47,Cryptography [48],Cryptography,1391
+doc26_chunk48,Cryptography [49],Cryptography,1392
+doc26_chunk49,Cryptography [50],Cryptography,1393
+doc26_chunk50,Cryptography [51],Cryptography,1394
+doc26_chunk51,Cryptography [52],Cryptography,1395
+doc26_chunk52,Cryptography [53],Cryptography,1396
+doc26_chunk53,Cryptography [54],Cryptography,1397
+doc26_chunk54,Cryptography [55],Cryptography,1398
+doc26_chunk55,Cryptography [56],Cryptography,1399
+doc26_chunk56,Cryptography [57],Cryptography,1400
+doc26_chunk57,Cryptography [58],Cryptography,1401
+doc26_chunk58,Cryptography [59],Cryptography,1402
+doc26_chunk59,Cryptography [60],Cryptography,1403
+doc26_chunk60,Cryptography [61],Cryptography,1404
+doc26_chunk61,Cryptography [62],Cryptography,1405
+doc26_chunk62,Cryptography [63],Cryptography,1406
+doc26_chunk63,Cryptography [64],Cryptography,1407
+doc26_chunk64,Cryptography [65],Cryptography,1408
+doc26_chunk65,Cryptography [66],Cryptography,1409
+doc27_chunk0,Computer network [1],Computer network,1410
+doc27_chunk1,Computer network [2],Computer network,1411
+doc27_chunk2,Computer network [3],Computer network,1412
+doc27_chunk3,Computer network [4],Computer network,1413
+doc27_chunk4,Computer network [5],Computer network,1414
+doc27_chunk5,Computer network [6],Computer network,1415
+doc27_chunk6,Computer network [7],Computer network,1416
+doc27_chunk7,Computer network [8],Computer network,1417
+doc27_chunk8,Computer network [9],Computer network,1418
+doc27_chunk9,Computer network [10],Computer network,1419
+doc27_chunk10,Computer network [11],Computer network,1420
+doc27_chunk11,Computer network [12],Computer network,1421
+doc27_chunk12,Computer network [13],Computer network,1422
+doc27_chunk13,Computer network [14],Computer network,1423
+doc27_chunk14,Computer network [15],Computer network,1424
+doc27_chunk15,Computer network [16],Computer network,1425
+doc27_chunk16,Computer network [17],Computer network,1426
+doc27_chunk17,Computer network [18],Computer network,1427
+doc27_chunk18,Computer network [19],Computer network,1428
+doc27_chunk19,Computer network [20],Computer network,1429
+doc27_chunk20,Computer network [21],Computer network,1430
+doc27_chunk21,Computer network [22],Computer network,1431
+doc27_chunk22,Computer network [23],Computer network,1432
+doc27_chunk23,Computer network [24],Computer network,1433
+doc27_chunk24,Computer network [25],Computer network,1434
+doc27_chunk25,Computer network [26],Computer network,1435
+doc27_chunk26,Computer network [27],Computer network,1436
+doc27_chunk27,Computer network [28],Computer network,1437
+doc27_chunk28,Computer network [29],Computer network,1438
+doc27_chunk29,Computer network [30],Computer network,1439
+doc27_chunk30,Computer network [31],Computer network,1440
+doc27_chunk31,Computer network [32],Computer network,1441
+doc27_chunk32,Computer network [33],Computer network,1442
+doc27_chunk33,Computer network [34],Computer network,1443
+doc27_chunk34,Computer network [35],Computer network,1444
+doc27_chunk35,Computer network [36],Computer network,1445
+doc27_chunk36,Computer network [37],Computer network,1446
+doc27_chunk37,Computer network [38],Computer network,1447
+doc27_chunk38,Computer network [39],Computer network,1448
+doc27_chunk39,Computer network [40],Computer network,1449
+doc27_chunk40,Computer network [41],Computer network,1450
+doc27_chunk41,Computer network [42],Computer network,1451
+doc27_chunk42,Computer network [43],Computer network,1452
+doc27_chunk43,Computer network [44],Computer network,1453
+doc27_chunk44,Computer network [45],Computer network,1454
+doc27_chunk45,Computer network [46],Computer network,1455
+doc27_chunk46,Computer network [47],Computer network,1456
+doc27_chunk47,Computer network [48],Computer network,1457
+doc27_chunk48,Computer network [49],Computer network,1458
+doc27_chunk49,Computer network [50],Computer network,1459
+doc27_chunk50,Computer network [51],Computer network,1460
+doc27_chunk51,Computer network [52],Computer network,1461
+doc27_chunk52,Computer network [53],Computer network,1462
+doc27_chunk53,Computer network [54],Computer network,1463
+doc28_chunk0,Virtual reality [1],Virtual reality,1464
+doc28_chunk1,Virtual reality [2],Virtual reality,1465
+doc28_chunk2,Virtual reality [3],Virtual reality,1466
+doc28_chunk3,Virtual reality [4],Virtual reality,1467
+doc28_chunk4,Virtual reality [5],Virtual reality,1468
+doc28_chunk5,Virtual reality [6],Virtual reality,1469
+doc28_chunk6,Virtual reality [7],Virtual reality,1470
+doc28_chunk7,Virtual reality [8],Virtual reality,1471
+doc28_chunk8,Virtual reality [9],Virtual reality,1472
+doc28_chunk9,Virtual reality [10],Virtual reality,1473
+doc28_chunk10,Virtual reality [11],Virtual reality,1474
+doc28_chunk11,Virtual reality [12],Virtual reality,1475
+doc28_chunk12,Virtual reality [13],Virtual reality,1476
+doc28_chunk13,Virtual reality [14],Virtual reality,1477
+doc28_chunk14,Virtual reality [15],Virtual reality,1478
+doc28_chunk15,Virtual reality [16],Virtual reality,1479
+doc28_chunk16,Virtual reality [17],Virtual reality,1480
+doc28_chunk17,Virtual reality [18],Virtual reality,1481
+doc28_chunk18,Virtual reality [19],Virtual reality,1482
+doc28_chunk19,Virtual reality [20],Virtual reality,1483
+doc28_chunk20,Virtual reality [21],Virtual reality,1484
+doc28_chunk21,Virtual reality [22],Virtual reality,1485
+doc28_chunk22,Virtual reality [23],Virtual reality,1486
+doc28_chunk23,Virtual reality [24],Virtual reality,1487
+doc28_chunk24,Virtual reality [25],Virtual reality,1488
+doc28_chunk25,Virtual reality [26],Virtual reality,1489
+doc28_chunk26,Virtual reality [27],Virtual reality,1490
+doc28_chunk27,Virtual reality [28],Virtual reality,1491
+doc28_chunk28,Virtual reality [29],Virtual reality,1492
+doc28_chunk29,Virtual reality [30],Virtual reality,1493
+doc28_chunk30,Virtual reality [31],Virtual reality,1494
+doc28_chunk31,Virtual reality [32],Virtual reality,1495
+doc28_chunk32,Virtual reality [33],Virtual reality,1496
+doc28_chunk33,Virtual reality [34],Virtual reality,1497
+doc28_chunk34,Virtual reality [35],Virtual reality,1498
+doc28_chunk35,Virtual reality [36],Virtual reality,1499
+doc28_chunk36,Virtual reality [37],Virtual reality,1500
+doc28_chunk37,Virtual reality [38],Virtual reality,1501
+doc28_chunk38,Virtual reality [39],Virtual reality,1502
+doc28_chunk39,Virtual reality [40],Virtual reality,1503
+doc28_chunk40,Virtual reality [41],Virtual reality,1504
+doc28_chunk41,Virtual reality [42],Virtual reality,1505
+doc28_chunk42,Virtual reality [43],Virtual reality,1506
+doc28_chunk43,Virtual reality [44],Virtual reality,1507
+doc28_chunk44,Virtual reality [45],Virtual reality,1508
+doc28_chunk45,Virtual reality [46],Virtual reality,1509
+doc28_chunk46,Virtual reality [47],Virtual reality,1510
+doc28_chunk47,Virtual reality [48],Virtual reality,1511
+doc28_chunk48,Virtual reality [49],Virtual reality,1512
+doc28_chunk49,Virtual reality [50],Virtual reality,1513
+doc28_chunk50,Virtual reality [51],Virtual reality,1514
+doc28_chunk51,Virtual reality [52],Virtual reality,1515
+doc28_chunk52,Virtual reality [53],Virtual reality,1516
+doc28_chunk53,Virtual reality [54],Virtual reality,1517
+doc28_chunk54,Virtual reality [55],Virtual reality,1518
+doc29_chunk0,Augmented reality [1],Augmented reality,1519
+doc29_chunk1,Augmented reality [2],Augmented reality,1520
+doc29_chunk2,Augmented reality [3],Augmented reality,1521
+doc29_chunk3,Augmented reality [4],Augmented reality,1522
+doc29_chunk4,Augmented reality [5],Augmented reality,1523
+doc29_chunk5,Augmented reality [6],Augmented reality,1524
+doc29_chunk6,Augmented reality [7],Augmented reality,1525
+doc29_chunk7,Augmented reality [8],Augmented reality,1526
+doc29_chunk8,Augmented reality [9],Augmented reality,1527
+doc29_chunk9,Augmented reality [10],Augmented reality,1528
+doc29_chunk10,Augmented reality [11],Augmented reality,1529
+doc29_chunk11,Augmented reality [12],Augmented reality,1530
+doc29_chunk12,Augmented reality [13],Augmented reality,1531
+doc29_chunk13,Augmented reality [14],Augmented reality,1532
+doc29_chunk14,Augmented reality [15],Augmented reality,1533
+doc29_chunk15,Augmented reality [16],Augmented reality,1534
+doc29_chunk16,Augmented reality [17],Augmented reality,1535
+doc29_chunk17,Augmented reality [18],Augmented reality,1536
+doc29_chunk18,Augmented reality [19],Augmented reality,1537
+doc29_chunk19,Augmented reality [20],Augmented reality,1538
+doc29_chunk20,Augmented reality [21],Augmented reality,1539
+doc29_chunk21,Augmented reality [22],Augmented reality,1540
+doc29_chunk22,Augmented reality [23],Augmented reality,1541
+doc29_chunk23,Augmented reality [24],Augmented reality,1542
+doc29_chunk24,Augmented reality [25],Augmented reality,1543
+doc29_chunk25,Augmented reality [26],Augmented reality,1544
+doc29_chunk26,Augmented reality [27],Augmented reality,1545
+doc29_chunk27,Augmented reality [28],Augmented reality,1546
+doc29_chunk28,Augmented reality [29],Augmented reality,1547
+doc29_chunk29,Augmented reality [30],Augmented reality,1548
+doc29_chunk30,Augmented reality [31],Augmented reality,1549
+doc29_chunk31,Augmented reality [32],Augmented reality,1550
+doc29_chunk32,Augmented reality [33],Augmented reality,1551
+doc30_chunk0,Video game development [1],Video game development,1552
+doc30_chunk1,Video game development [2],Video game development,1553
+doc30_chunk2,Video game development [3],Video game development,1554
+doc30_chunk3,Video game development [4],Video game development,1555
+doc30_chunk4,Video game development [5],Video game development,1556
+doc30_chunk5,Video game development [6],Video game development,1557
+doc30_chunk6,Video game development [7],Video game development,1558
+doc30_chunk7,Video game development [8],Video game development,1559
+doc30_chunk8,Video game development [9],Video game development,1560
+doc30_chunk9,Video game development [10],Video game development,1561
+doc30_chunk10,Video game development [11],Video game development,1562
+doc30_chunk11,Video game development [12],Video game development,1563
+doc30_chunk12,Video game development [13],Video game development,1564
+doc30_chunk13,Video game development [14],Video game development,1565
+doc30_chunk14,Video game development [15],Video game development,1566
+doc30_chunk15,Video game development [16],Video game development,1567
+doc30_chunk16,Video game development [17],Video game development,1568
+doc30_chunk17,Video game development [18],Video game development,1569
+doc30_chunk18,Video game development [19],Video game development,1570
+doc30_chunk19,Video game development [20],Video game development,1571
+doc30_chunk20,Video game development [21],Video game development,1572
+doc30_chunk21,Video game development [22],Video game development,1573
+doc30_chunk22,Video game development [23],Video game development,1574
+doc30_chunk23,Video game development [24],Video game development,1575
+doc30_chunk24,Video game development [25],Video game development,1576
+doc30_chunk25,Video game development [26],Video game development,1577
+doc30_chunk26,Video game development [27],Video game development,1578
+doc30_chunk27,Video game development [28],Video game development,1579
+doc30_chunk28,Video game development [29],Video game development,1580
+doc30_chunk29,Video game development [30],Video game development,1581
+doc30_chunk30,Video game development [31],Video game development,1582
+doc30_chunk31,Video game development [32],Video game development,1583
+doc30_chunk32,Video game development [33],Video game development,1584
+doc30_chunk33,Video game development [34],Video game development,1585
+doc30_chunk34,Video game development [35],Video game development,1586
+doc30_chunk35,Video game development [36],Video game development,1587
+doc30_chunk36,Video game development [37],Video game development,1588
+doc30_chunk37,Video game development [38],Video game development,1589
+doc30_chunk38,Video game development [39],Video game development,1590
+doc30_chunk39,Video game development [40],Video game development,1591
+doc30_chunk40,Video game development [41],Video game development,1592
+doc30_chunk41,Video game development [42],Video game development,1593
+doc30_chunk42,Video game development [43],Video game development,1594
+doc30_chunk43,Video game development [44],Video game development,1595
+doc30_chunk44,Video game development [45],Video game development,1596
+doc30_chunk45,Video game development [46],Video game development,1597
+doc30_chunk46,Video game development [47],Video game development,1598
+doc30_chunk47,Video game development [48],Video game development,1599
+doc30_chunk48,Video game development [49],Video game development,1600
+doc30_chunk49,Video game development [50],Video game development,1601
+doc30_chunk50,Video game development [51],Video game development,1602
+doc30_chunk51,Video game development [52],Video game development,1603
+doc30_chunk52,Video game development [53],Video game development,1604
+doc30_chunk53,Video game development [54],Video game development,1605
+doc30_chunk54,Video game development [55],Video game development,1606
+doc30_chunk55,Video game development [56],Video game development,1607
+doc30_chunk56,Video game development [57],Video game development,1608
+doc30_chunk57,Video game development [58],Video game development,1609
+doc30_chunk58,Video game development [59],Video game development,1610
+doc30_chunk59,Video game development [60],Video game development,1611
+doc30_chunk60,Video game development [61],Video game development,1612
+doc30_chunk61,Video game development [62],Video game development,1613
+doc30_chunk62,Video game development [63],Video game development,1614
+doc30_chunk63,Video game development [64],Video game development,1615
+doc31_chunk0,Web development [1],Web development,1616
+doc31_chunk1,Web development [2],Web development,1617
+doc31_chunk2,Web development [3],Web development,1618
+doc31_chunk3,Web development [4],Web development,1619
+doc32_chunk0,API [1],API,1620
+doc32_chunk1,API [2],API,1621
+doc32_chunk2,API [3],API,1622
+doc32_chunk3,API [4],API,1623
+doc32_chunk4,API [5],API,1624
+doc32_chunk5,API [6],API,1625
+doc32_chunk6,API [7],API,1626
+doc32_chunk7,API [8],API,1627
+doc32_chunk8,API [9],API,1628
+doc32_chunk9,API [10],API,1629
+doc32_chunk10,API [11],API,1630
+doc32_chunk11,API [12],API,1631
+doc32_chunk12,API [13],API,1632
+doc32_chunk13,API [14],API,1633
+doc32_chunk14,API [15],API,1634
+doc32_chunk15,API [16],API,1635
+doc32_chunk16,API [17],API,1636
+doc32_chunk17,API [18],API,1637
+doc32_chunk18,API [19],API,1638
+doc32_chunk19,API [20],API,1639
+doc32_chunk20,API [21],API,1640
+doc32_chunk21,API [22],API,1641
+doc32_chunk22,API [23],API,1642
+doc32_chunk23,API [24],API,1643
+doc32_chunk24,API [25],API,1644
+doc33_chunk0,Microservices [1],Microservices,1645
+doc33_chunk1,Microservices [2],Microservices,1646
+doc33_chunk2,Microservices [3],Microservices,1647
+doc33_chunk3,Microservices [4],Microservices,1648
+doc33_chunk4,Microservices [5],Microservices,1649
+doc33_chunk5,Microservices [6],Microservices,1650
+doc33_chunk6,Microservices [7],Microservices,1651
+doc33_chunk7,Microservices [8],Microservices,1652
+doc33_chunk8,Microservices [9],Microservices,1653
+doc33_chunk9,Microservices [10],Microservices,1654
+doc33_chunk10,Microservices [11],Microservices,1655
+doc33_chunk11,Microservices [12],Microservices,1656
+doc33_chunk12,Microservices [13],Microservices,1657
+doc33_chunk13,Microservices [14],Microservices,1658
+doc33_chunk14,Microservices [15],Microservices,1659
+doc33_chunk15,Microservices [16],Microservices,1660
+doc33_chunk16,Microservices [17],Microservices,1661
+doc33_chunk17,Microservices [18],Microservices,1662
+doc33_chunk18,Microservices [19],Microservices,1663
+doc33_chunk19,Microservices [20],Microservices,1664
+doc34_chunk0,Kubernetes [1],Kubernetes,1665
+doc34_chunk1,Kubernetes [2],Kubernetes,1666
+doc34_chunk2,Kubernetes [3],Kubernetes,1667
+doc34_chunk3,Kubernetes [4],Kubernetes,1668
+doc34_chunk4,Kubernetes [5],Kubernetes,1669
+doc34_chunk5,Kubernetes [6],Kubernetes,1670
+doc34_chunk6,Kubernetes [7],Kubernetes,1671
+doc34_chunk7,Kubernetes [8],Kubernetes,1672
+doc34_chunk8,Kubernetes [9],Kubernetes,1673
+doc34_chunk9,Kubernetes [10],Kubernetes,1674
+doc34_chunk10,Kubernetes [11],Kubernetes,1675
+doc34_chunk11,Kubernetes [12],Kubernetes,1676
+doc34_chunk12,Kubernetes [13],Kubernetes,1677
+doc34_chunk13,Kubernetes [14],Kubernetes,1678
+doc34_chunk14,Kubernetes [15],Kubernetes,1679
+doc34_chunk15,Kubernetes [16],Kubernetes,1680
+doc34_chunk16,Kubernetes [17],Kubernetes,1681
+doc34_chunk17,Kubernetes [18],Kubernetes,1682
+doc34_chunk18,Kubernetes [19],Kubernetes,1683
+doc34_chunk19,Kubernetes [20],Kubernetes,1684
+doc34_chunk20,Kubernetes [21],Kubernetes,1685
+doc34_chunk21,Kubernetes [22],Kubernetes,1686
+doc34_chunk22,Kubernetes [23],Kubernetes,1687
+doc34_chunk23,Kubernetes [24],Kubernetes,1688
+doc34_chunk24,Kubernetes [25],Kubernetes,1689
+doc34_chunk25,Kubernetes [26],Kubernetes,1690
+doc34_chunk26,Kubernetes [27],Kubernetes,1691
+doc34_chunk27,Kubernetes [28],Kubernetes,1692
+doc34_chunk28,Kubernetes [29],Kubernetes,1693
+doc34_chunk29,Kubernetes [30],Kubernetes,1694
+doc34_chunk30,Kubernetes [31],Kubernetes,1695
+doc34_chunk31,Kubernetes [32],Kubernetes,1696
+doc34_chunk32,Kubernetes [33],Kubernetes,1697
+doc34_chunk33,Kubernetes [34],Kubernetes,1698
+doc34_chunk34,Kubernetes [35],Kubernetes,1699
+doc34_chunk35,Kubernetes [36],Kubernetes,1700
+doc34_chunk36,Kubernetes [37],Kubernetes,1701
+doc34_chunk37,Kubernetes [38],Kubernetes,1702
+doc35_chunk0,DevOps [1],DevOps,1703
+doc35_chunk1,DevOps [2],DevOps,1704
+doc35_chunk2,DevOps [3],DevOps,1705
+doc35_chunk3,DevOps [4],DevOps,1706
+doc35_chunk4,DevOps [5],DevOps,1707
+doc35_chunk5,DevOps [6],DevOps,1708
+doc35_chunk6,DevOps [7],DevOps,1709
+doc35_chunk7,DevOps [8],DevOps,1710
+doc35_chunk8,DevOps [9],DevOps,1711
+doc35_chunk9,DevOps [10],DevOps,1712
+doc35_chunk10,DevOps [11],DevOps,1713
+doc35_chunk11,DevOps [12],DevOps,1714
+doc35_chunk12,DevOps [13],DevOps,1715
+doc35_chunk13,DevOps [14],DevOps,1716
+doc35_chunk14,DevOps [15],DevOps,1717
+doc35_chunk15,DevOps [16],DevOps,1718
+doc35_chunk16,DevOps [17],DevOps,1719
+doc35_chunk17,DevOps [18],DevOps,1720
+doc35_chunk18,DevOps [19],DevOps,1721
+doc36_chunk0,Continuous integration [1],Continuous integration,1722
+doc36_chunk1,Continuous integration [2],Continuous integration,1723
+doc36_chunk2,Continuous integration [3],Continuous integration,1724
+doc36_chunk3,Continuous integration [4],Continuous integration,1725
+doc36_chunk4,Continuous integration [5],Continuous integration,1726
+doc36_chunk5,Continuous integration [6],Continuous integration,1727
+doc36_chunk6,Continuous integration [7],Continuous integration,1728
+doc36_chunk7,Continuous integration [8],Continuous integration,1729
+doc36_chunk8,Continuous integration [9],Continuous integration,1730
+doc36_chunk9,Continuous integration [10],Continuous integration,1731
+doc36_chunk10,Continuous integration [11],Continuous integration,1732
+doc36_chunk11,Continuous integration [12],Continuous integration,1733
+doc36_chunk12,Continuous integration [13],Continuous integration,1734
+doc36_chunk13,Continuous integration [14],Continuous integration,1735
+doc37_chunk0,Agile software development [1],Agile software development,1736
+doc37_chunk1,Agile software development [2],Agile software development,1737
+doc37_chunk2,Agile software development [3],Agile software development,1738
+doc37_chunk3,Agile software development [4],Agile software development,1739
+doc37_chunk4,Agile software development [5],Agile software development,1740
+doc37_chunk5,Agile software development [6],Agile software development,1741
+doc37_chunk6,Agile software development [7],Agile software development,1742
+doc37_chunk7,Agile software development [8],Agile software development,1743
+doc37_chunk8,Agile software development [9],Agile software development,1744
+doc37_chunk9,Agile software development [10],Agile software development,1745
+doc37_chunk10,Agile software development [11],Agile software development,1746
+doc37_chunk11,Agile software development [12],Agile software development,1747
+doc37_chunk12,Agile software development [13],Agile software development,1748
+doc37_chunk13,Agile software development [14],Agile software development,1749
+doc37_chunk14,Agile software development [15],Agile software development,1750
+doc37_chunk15,Agile software development [16],Agile software development,1751
+doc37_chunk16,Agile software development [17],Agile software development,1752
+doc37_chunk17,Agile software development [18],Agile software development,1753
+doc37_chunk18,Agile software development [19],Agile software development,1754
+doc37_chunk19,Agile software development [20],Agile software development,1755
+doc37_chunk20,Agile software development [21],Agile software development,1756
+doc37_chunk21,Agile software development [22],Agile software development,1757
+doc37_chunk22,Agile software development [23],Agile software development,1758
+doc37_chunk23,Agile software development [24],Agile software development,1759
+doc37_chunk24,Agile software development [25],Agile software development,1760
+doc37_chunk25,Agile software development [26],Agile software development,1761
+doc37_chunk26,Agile software development [27],Agile software development,1762
+doc37_chunk27,Agile software development [28],Agile software development,1763
+doc37_chunk28,Agile software development [29],Agile software development,1764
+doc37_chunk29,Agile software development [30],Agile software development,1765
+doc37_chunk30,Agile software development [31],Agile software development,1766
+doc37_chunk31,Agile software development [32],Agile software development,1767
+doc37_chunk32,Agile software development [33],Agile software development,1768
+doc37_chunk33,Agile software development [34],Agile software development,1769
+doc37_chunk34,Agile software development [35],Agile software development,1770
+doc37_chunk35,Agile software development [36],Agile software development,1771
+doc37_chunk36,Agile software development [37],Agile software development,1772
+doc37_chunk37,Agile software development [38],Agile software development,1773
+doc37_chunk38,Agile software development [39],Agile software development,1774
+doc37_chunk39,Agile software development [40],Agile software development,1775
+doc37_chunk40,Agile software development [41],Agile software development,1776
+doc37_chunk41,Agile software development [42],Agile software development,1777
+doc37_chunk42,Agile software development [43],Agile software development,1778
+doc37_chunk43,Agile software development [44],Agile software development,1779
+doc37_chunk44,Agile software development [45],Agile software development,1780
+doc37_chunk45,Agile software development [46],Agile software development,1781
+doc37_chunk46,Agile software development [47],Agile software development,1782
+doc38_chunk0,Object-oriented programming [1],Object-oriented programming,1783
+doc38_chunk1,Object-oriented programming [2],Object-oriented programming,1784
+doc38_chunk2,Object-oriented programming [3],Object-oriented programming,1785
+doc38_chunk3,Object-oriented programming [4],Object-oriented programming,1786
+doc38_chunk4,Object-oriented programming [5],Object-oriented programming,1787
+doc38_chunk5,Object-oriented programming [6],Object-oriented programming,1788
+doc38_chunk6,Object-oriented programming [7],Object-oriented programming,1789
+doc38_chunk7,Object-oriented programming [8],Object-oriented programming,1790
+doc38_chunk8,Object-oriented programming [9],Object-oriented programming,1791
+doc38_chunk9,Object-oriented programming [10],Object-oriented programming,1792
+doc38_chunk10,Object-oriented programming [11],Object-oriented programming,1793
+doc38_chunk11,Object-oriented programming [12],Object-oriented programming,1794
+doc38_chunk12,Object-oriented programming [13],Object-oriented programming,1795
+doc38_chunk13,Object-oriented programming [14],Object-oriented programming,1796
+doc38_chunk14,Object-oriented programming [15],Object-oriented programming,1797
+doc38_chunk15,Object-oriented programming [16],Object-oriented programming,1798
+doc38_chunk16,Object-oriented programming [17],Object-oriented programming,1799
+doc38_chunk17,Object-oriented programming [18],Object-oriented programming,1800
+doc38_chunk18,Object-oriented programming [19],Object-oriented programming,1801
+doc38_chunk19,Object-oriented programming [20],Object-oriented programming,1802
+doc38_chunk20,Object-oriented programming [21],Object-oriented programming,1803
+doc38_chunk21,Object-oriented programming [22],Object-oriented programming,1804
+doc38_chunk22,Object-oriented programming [23],Object-oriented programming,1805
+doc38_chunk23,Object-oriented programming [24],Object-oriented programming,1806
+doc38_chunk24,Object-oriented programming [25],Object-oriented programming,1807
+doc38_chunk25,Object-oriented programming [26],Object-oriented programming,1808
+doc38_chunk26,Object-oriented programming [27],Object-oriented programming,1809
+doc38_chunk27,Object-oriented programming [28],Object-oriented programming,1810
+doc38_chunk28,Object-oriented programming [29],Object-oriented programming,1811
+doc38_chunk29,Object-oriented programming [30],Object-oriented programming,1812
+doc39_chunk0,Functional programming [1],Functional programming,1813
+doc39_chunk1,Functional programming [2],Functional programming,1814
+doc39_chunk2,Functional programming [3],Functional programming,1815
+doc39_chunk3,Functional programming [4],Functional programming,1816
+doc39_chunk4,Functional programming [5],Functional programming,1817
+doc39_chunk5,Functional programming [6],Functional programming,1818
+doc39_chunk6,Functional programming [7],Functional programming,1819
+doc39_chunk7,Functional programming [8],Functional programming,1820
+doc39_chunk8,Functional programming [9],Functional programming,1821
+doc39_chunk9,Functional programming [10],Functional programming,1822
+doc39_chunk10,Functional programming [11],Functional programming,1823
+doc39_chunk11,Functional programming [12],Functional programming,1824
+doc39_chunk12,Functional programming [13],Functional programming,1825
+doc39_chunk13,Functional programming [14],Functional programming,1826
+doc39_chunk14,Functional programming [15],Functional programming,1827
+doc39_chunk15,Functional programming [16],Functional programming,1828
+doc39_chunk16,Functional programming [17],Functional programming,1829
+doc39_chunk17,Functional programming [18],Functional programming,1830
+doc39_chunk18,Functional programming [19],Functional programming,1831
+doc39_chunk19,Functional programming [20],Functional programming,1832
+doc39_chunk20,Functional programming [21],Functional programming,1833
+doc39_chunk21,Functional programming [22],Functional programming,1834
+doc39_chunk22,Functional programming [23],Functional programming,1835
+doc39_chunk23,Functional programming [24],Functional programming,1836
+doc39_chunk24,Functional programming [25],Functional programming,1837
+doc39_chunk25,Functional programming [26],Functional programming,1838
+doc39_chunk26,Functional programming [27],Functional programming,1839
+doc39_chunk27,Functional programming [28],Functional programming,1840
+doc39_chunk28,Functional programming [29],Functional programming,1841
+doc39_chunk29,Functional programming [30],Functional programming,1842
+doc39_chunk30,Functional programming [31],Functional programming,1843
+doc39_chunk31,Functional programming [32],Functional programming,1844
+doc39_chunk32,Functional programming [33],Functional programming,1845
+doc39_chunk33,Functional programming [34],Functional programming,1846
+doc39_chunk34,Functional programming [35],Functional programming,1847
+doc39_chunk35,Functional programming [36],Functional programming,1848
+doc39_chunk36,Functional programming [37],Functional programming,1849
+doc39_chunk37,Functional programming [38],Functional programming,1850
+doc39_chunk38,Functional programming [39],Functional programming,1851
+doc39_chunk39,Functional programming [40],Functional programming,1852
+doc39_chunk40,Functional programming [41],Functional programming,1853
+doc39_chunk41,Functional programming [42],Functional programming,1854
+doc39_chunk42,Functional programming [43],Functional programming,1855
+doc40_chunk0,Concurrency (computer science) [1],Concurrency (computer science),1856
+doc40_chunk1,Concurrency (computer science) [2],Concurrency (computer science),1857
+doc40_chunk2,Concurrency (computer science) [3],Concurrency (computer science),1858
+doc40_chunk3,Concurrency (computer science) [4],Concurrency (computer science),1859
+doc40_chunk4,Concurrency (computer science) [5],Concurrency (computer science),1860
+doc40_chunk5,Concurrency (computer science) [6],Concurrency (computer science),1861
+doc40_chunk6,Concurrency (computer science) [7],Concurrency (computer science),1862
+doc40_chunk7,Concurrency (computer science) [8],Concurrency (computer science),1863
+doc40_chunk8,Concurrency (computer science) [9],Concurrency (computer science),1864
+doc40_chunk9,Concurrency (computer science) [10],Concurrency (computer science),1865
+doc41_chunk0,Distributed computing [1],Distributed computing,1866
+doc41_chunk1,Distributed computing [2],Distributed computing,1867
+doc41_chunk2,Distributed computing [3],Distributed computing,1868
+doc41_chunk3,Distributed computing [4],Distributed computing,1869
+doc41_chunk4,Distributed computing [5],Distributed computing,1870
+doc41_chunk5,Distributed computing [6],Distributed computing,1871
+doc41_chunk6,Distributed computing [7],Distributed computing,1872
+doc41_chunk7,Distributed computing [8],Distributed computing,1873
+doc41_chunk8,Distributed computing [9],Distributed computing,1874
+doc41_chunk9,Distributed computing [10],Distributed computing,1875
+doc41_chunk10,Distributed computing [11],Distributed computing,1876
+doc41_chunk11,Distributed computing [12],Distributed computing,1877
+doc41_chunk12,Distributed computing [13],Distributed computing,1878
+doc41_chunk13,Distributed computing [14],Distributed computing,1879
+doc41_chunk14,Distributed computing [15],Distributed computing,1880
+doc41_chunk15,Distributed computing [16],Distributed computing,1881
+doc41_chunk16,Distributed computing [17],Distributed computing,1882
+doc41_chunk17,Distributed computing [18],Distributed computing,1883
+doc41_chunk18,Distributed computing [19],Distributed computing,1884
+doc41_chunk19,Distributed computing [20],Distributed computing,1885
+doc41_chunk20,Distributed computing [21],Distributed computing,1886
+doc41_chunk21,Distributed computing [22],Distributed computing,1887
+doc41_chunk22,Distributed computing [23],Distributed computing,1888
+doc41_chunk23,Distributed computing [24],Distributed computing,1889
+doc41_chunk24,Distributed computing [25],Distributed computing,1890
+doc41_chunk25,Distributed computing [26],Distributed computing,1891
+doc41_chunk26,Distributed computing [27],Distributed computing,1892
+doc41_chunk27,Distributed computing [28],Distributed computing,1893
+doc41_chunk28,Distributed computing [29],Distributed computing,1894
+doc42_chunk0,Graphics processing unit [1],Graphics processing unit,1895
+doc42_chunk1,Graphics processing unit [2],Graphics processing unit,1896
+doc42_chunk2,Graphics processing unit [3],Graphics processing unit,1897
+doc42_chunk3,Graphics processing unit [4],Graphics processing unit,1898
+doc42_chunk4,Graphics processing unit [5],Graphics processing unit,1899
+doc42_chunk5,Graphics processing unit [6],Graphics processing unit,1900
+doc42_chunk6,Graphics processing unit [7],Graphics processing unit,1901
+doc42_chunk7,Graphics processing unit [8],Graphics processing unit,1902
+doc42_chunk8,Graphics processing unit [9],Graphics processing unit,1903
+doc42_chunk9,Graphics processing unit [10],Graphics processing unit,1904
+doc42_chunk10,Graphics processing unit [11],Graphics processing unit,1905
+doc42_chunk11,Graphics processing unit [12],Graphics processing unit,1906
+doc42_chunk12,Graphics processing unit [13],Graphics processing unit,1907
+doc42_chunk13,Graphics processing unit [14],Graphics processing unit,1908
+doc42_chunk14,Graphics processing unit [15],Graphics processing unit,1909
+doc42_chunk15,Graphics processing unit [16],Graphics processing unit,1910
+doc42_chunk16,Graphics processing unit [17],Graphics processing unit,1911
+doc42_chunk17,Graphics processing unit [18],Graphics processing unit,1912
+doc42_chunk18,Graphics processing unit [19],Graphics processing unit,1913
+doc42_chunk19,Graphics processing unit [20],Graphics processing unit,1914
+doc42_chunk20,Graphics processing unit [21],Graphics processing unit,1915
+doc42_chunk21,Graphics processing unit [22],Graphics processing unit,1916
+doc42_chunk22,Graphics processing unit [23],Graphics processing unit,1917
+doc42_chunk23,Graphics processing unit [24],Graphics processing unit,1918
+doc42_chunk24,Graphics processing unit [25],Graphics processing unit,1919
+doc42_chunk25,Graphics processing unit [26],Graphics processing unit,1920
+doc42_chunk26,Graphics processing unit [27],Graphics processing unit,1921
+doc42_chunk27,Graphics processing unit [28],Graphics processing unit,1922
+doc42_chunk28,Graphics processing unit [29],Graphics processing unit,1923
+doc42_chunk29,Graphics processing unit [30],Graphics processing unit,1924
+doc42_chunk30,Graphics processing unit [31],Graphics processing unit,1925
+doc42_chunk31,Graphics processing unit [32],Graphics processing unit,1926
+doc42_chunk32,Graphics processing unit [33],Graphics processing unit,1927
+doc42_chunk33,Graphics processing unit [34],Graphics processing unit,1928
+doc42_chunk34,Graphics processing unit [35],Graphics processing unit,1929
+doc42_chunk35,Graphics processing unit [36],Graphics processing unit,1930
+doc43_chunk0,CUDA [1],CUDA,1931
+doc43_chunk1,CUDA [2],CUDA,1932
+doc43_chunk2,CUDA [3],CUDA,1933
+doc43_chunk3,CUDA [4],CUDA,1934
+doc43_chunk4,CUDA [5],CUDA,1935
+doc43_chunk5,CUDA [6],CUDA,1936
+doc43_chunk6,CUDA [7],CUDA,1937
+doc43_chunk7,CUDA [8],CUDA,1938
+doc43_chunk8,CUDA [9],CUDA,1939
+doc43_chunk9,CUDA [10],CUDA,1940
+doc43_chunk10,CUDA [11],CUDA,1941
+doc43_chunk11,CUDA [12],CUDA,1942
+doc43_chunk12,CUDA [13],CUDA,1943
+doc43_chunk13,CUDA [14],CUDA,1944
+doc43_chunk14,CUDA [15],CUDA,1945
+doc43_chunk15,CUDA [16],CUDA,1946
+doc43_chunk16,CUDA [17],CUDA,1947
+doc43_chunk17,CUDA [18],CUDA,1948
+doc43_chunk18,CUDA [19],CUDA,1949
+doc43_chunk19,CUDA [20],CUDA,1950
+doc43_chunk20,CUDA [21],CUDA,1951
+doc43_chunk21,CUDA [22],CUDA,1952
+doc43_chunk22,CUDA [23],CUDA,1953
+doc43_chunk23,CUDA [24],CUDA,1954
+doc44_chunk0,TensorFlow [1],TensorFlow,1955
+doc44_chunk1,TensorFlow [2],TensorFlow,1956
+doc44_chunk2,TensorFlow [3],TensorFlow,1957
+doc44_chunk3,TensorFlow [4],TensorFlow,1958
+doc44_chunk4,TensorFlow [5],TensorFlow,1959
+doc44_chunk5,TensorFlow [6],TensorFlow,1960
+doc44_chunk6,TensorFlow [7],TensorFlow,1961
+doc44_chunk7,TensorFlow [8],TensorFlow,1962
+doc44_chunk8,TensorFlow [9],TensorFlow,1963
+doc44_chunk9,TensorFlow [10],TensorFlow,1964
+doc44_chunk10,TensorFlow [11],TensorFlow,1965
+doc44_chunk11,TensorFlow [12],TensorFlow,1966
+doc44_chunk12,TensorFlow [13],TensorFlow,1967
+doc44_chunk13,TensorFlow [14],TensorFlow,1968
+doc44_chunk14,TensorFlow [15],TensorFlow,1969
+doc44_chunk15,TensorFlow [16],TensorFlow,1970
+doc44_chunk16,TensorFlow [17],TensorFlow,1971
+doc45_chunk0,PyTorch [1],PyTorch,1972
+doc45_chunk1,PyTorch [2],PyTorch,1973
+doc45_chunk2,PyTorch [3],PyTorch,1974
+doc45_chunk3,PyTorch [4],PyTorch,1975
+doc45_chunk4,PyTorch [5],PyTorch,1976
+doc46_chunk0,Keras [1],Keras,1977
+doc46_chunk1,Keras [2],Keras,1978
+doc46_chunk2,Keras [3],Keras,1979
+doc47_chunk0,Scikit-learn [1],Scikit-learn,1980
+doc47_chunk1,Scikit-learn [2],Scikit-learn,1981
+doc47_chunk2,Scikit-learn [3],Scikit-learn,1982
+doc47_chunk3,Scikit-learn [4],Scikit-learn,1983
+doc47_chunk4,Scikit-learn [5],Scikit-learn,1984
+doc47_chunk5,Scikit-learn [6],Scikit-learn,1985
+doc47_chunk6,Scikit-learn [7],Scikit-learn,1986
+doc47_chunk7,Scikit-learn [8],Scikit-learn,1987
+doc48_chunk0,Pandas (software) [1],Pandas (software),1988
+doc48_chunk1,Pandas (software) [2],Pandas (software),1989
+doc48_chunk2,Pandas (software) [3],Pandas (software),1990
+doc48_chunk3,Pandas (software) [4],Pandas (software),1991
+doc48_chunk4,Pandas (software) [5],Pandas (software),1992
+doc48_chunk5,Pandas (software) [6],Pandas (software),1993
+doc48_chunk6,Pandas (software) [7],Pandas (software),1994
+doc48_chunk7,Pandas (software) [8],Pandas (software),1995
+doc48_chunk8,Pandas (software) [9],Pandas (software),1996
+doc48_chunk9,Pandas (software) [10],Pandas (software),1997
+doc48_chunk10,Pandas (software) [11],Pandas (software),1998
+doc48_chunk11,Pandas (software) [12],Pandas (software),1999
+doc48_chunk12,Pandas (software) [13],Pandas (software),2000
+doc48_chunk13,Pandas (software) [14],Pandas (software),2001
+doc48_chunk14,Pandas (software) [15],Pandas (software),2002
+doc48_chunk15,Pandas (software) [16],Pandas (software),2003
+doc48_chunk16,Pandas (software) [17],Pandas (software),2004
+doc48_chunk17,Pandas (software) [18],Pandas (software),2005
+doc49_chunk0,NumPy [1],NumPy,2006
+doc49_chunk1,NumPy [2],NumPy,2007
+doc49_chunk2,NumPy [3],NumPy,2008
+doc49_chunk3,NumPy [4],NumPy,2009
+doc49_chunk4,NumPy [5],NumPy,2010
+doc49_chunk5,NumPy [6],NumPy,2011
+doc49_chunk6,NumPy [7],NumPy,2012
+doc49_chunk7,NumPy [8],NumPy,2013
+doc49_chunk8,NumPy [9],NumPy,2014
+doc49_chunk9,NumPy [10],NumPy,2015
+doc49_chunk10,NumPy [11],NumPy,2016
+doc49_chunk11,NumPy [12],NumPy,2017
+doc49_chunk12,NumPy [13],NumPy,2018
+doc50_chunk0,SciPy [1],SciPy,2019
+doc50_chunk1,SciPy [2],SciPy,2020
+doc50_chunk2,SciPy [3],SciPy,2021
+doc50_chunk3,SciPy [4],SciPy,2022
+doc50_chunk4,SciPy [5],SciPy,2023
+doc50_chunk5,SciPy [6],SciPy,2024
+doc50_chunk6,SciPy [7],SciPy,2025
+doc51_chunk0,Data mining [1],Data mining,2026
+doc51_chunk1,Data mining [2],Data mining,2027
+doc51_chunk2,Data mining [3],Data mining,2028
+doc51_chunk3,Data mining [4],Data mining,2029
+doc51_chunk4,Data mining [5],Data mining,2030
+doc51_chunk5,Data mining [6],Data mining,2031
+doc51_chunk6,Data mining [7],Data mining,2032
+doc51_chunk7,Data mining [8],Data mining,2033
+doc51_chunk8,Data mining [9],Data mining,2034
+doc51_chunk9,Data mining [10],Data mining,2035
+doc51_chunk10,Data mining [11],Data mining,2036
+doc51_chunk11,Data mining [12],Data mining,2037
+doc51_chunk12,Data mining [13],Data mining,2038
+doc51_chunk13,Data mining [14],Data mining,2039
+doc51_chunk14,Data mining [15],Data mining,2040
+doc51_chunk15,Data mining [16],Data mining,2041
+doc51_chunk16,Data mining [17],Data mining,2042
+doc51_chunk17,Data mining [18],Data mining,2043
+doc51_chunk18,Data mining [19],Data mining,2044
+doc51_chunk19,Data mining [20],Data mining,2045
+doc51_chunk20,Data mining [21],Data mining,2046
+doc51_chunk21,Data mining [22],Data mining,2047
+doc51_chunk22,Data mining [23],Data mining,2048
+doc51_chunk23,Data mining [24],Data mining,2049
+doc51_chunk24,Data mining [25],Data mining,2050
+doc52_chunk0,Information retrieval [1],Information retrieval,2051
+doc52_chunk1,Information retrieval [2],Information retrieval,2052
+doc52_chunk2,Information retrieval [3],Information retrieval,2053
+doc52_chunk3,Information retrieval [4],Information retrieval,2054
+doc52_chunk4,Information retrieval [5],Information retrieval,2055
+doc52_chunk5,Information retrieval [6],Information retrieval,2056
+doc52_chunk6,Information retrieval [7],Information retrieval,2057
+doc52_chunk7,Information retrieval [8],Information retrieval,2058
+doc52_chunk8,Information retrieval [9],Information retrieval,2059
+doc52_chunk9,Information retrieval [10],Information retrieval,2060
+doc52_chunk10,Information retrieval [11],Information retrieval,2061
+doc52_chunk11,Information retrieval [12],Information retrieval,2062
+doc52_chunk12,Information retrieval [13],Information retrieval,2063
+doc52_chunk13,Information retrieval [14],Information retrieval,2064
+doc52_chunk14,Information retrieval [15],Information retrieval,2065
+doc52_chunk15,Information retrieval [16],Information retrieval,2066
+doc52_chunk16,Information retrieval [17],Information retrieval,2067
+doc52_chunk17,Information retrieval [18],Information retrieval,2068
+doc52_chunk18,Information retrieval [19],Information retrieval,2069
+doc52_chunk19,Information retrieval [20],Information retrieval,2070
+doc52_chunk20,Information retrieval [21],Information retrieval,2071
+doc52_chunk21,Information retrieval [22],Information retrieval,2072
+doc52_chunk22,Information retrieval [23],Information retrieval,2073
+doc52_chunk23,Information retrieval [24],Information retrieval,2074
+doc52_chunk24,Information retrieval [25],Information retrieval,2075

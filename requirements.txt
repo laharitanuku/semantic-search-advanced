@@ -1,0 +1,12 @@
+sentence-transformers==2.7.0
+faiss-cpu==1.8.0
+bm25s==0.1.10
+gradio==4.44.0
+pandas==2.2.2
+datasets==2.21.0
+transformers==4.44.2
+nltk==3.9.1
+numpy==1.26.4
+scikit-learn==1.5.2
+torch==2.4.1
+wikipedia==1.4.0

@@ -1,0 +1,48 @@
+[
+  {
+    "query": "What is machine learning?",
+    "relevant_chunk_ids": [
+      "doc0_chunk0",
+      "doc0_chunk10",
+      "doc0_chunk7",
+      "doc1_chunk8",
+      "doc0_chunk14"
+    ]
+  },
+  {
+    "query": "History of the Roman Empire",
+    "relevant_chunk_ids": []
+  },
+  {
+    "query": "How does photosynthesis work?",
+    "relevant_chunk_ids": []
+  },
+  {
+    "query": "Albert Einstein theory of relativity",
+    "relevant_chunk_ids": []
+  },
+  {
+    "query": "Climate change effects on oceans",
+    "relevant_chunk_ids": []
+  },
+  {
+    "query": "Python programming language history",
+    "relevant_chunk_ids": []
+  },
+  {
+    "query": "World War 2 causes and effects",
+    "relevant_chunk_ids": []
+  },
+  {
+    "query": "Human digestive system",
+    "relevant_chunk_ids": []
+  },
+  {
+    "query": "Solar system planets",
+    "relevant_chunk_ids": []
+  },
+  {
+    "query": "Football World Cup winners",
+    "relevant_chunk_ids": []
+  }
+]
